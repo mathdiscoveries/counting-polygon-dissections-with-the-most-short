@@ -1,0 +1,136 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "target": "PolygonDissectionShortestPaths",
+  "spec_module": "Challenge",
+  "sources_sha256": "f7e20c71320fa70ea7b70ac5d4cf1597cf4d0efe27d21859de469aa0ac1fda81",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "scope": "Cyclically labelled convex polygons with arbitrary noncrossing diagonal sets and all boundary edges. For n ≥ 3 the statements cover distance and the Fibonacci bound on shortest paths. For m ≥ 2 they cover both maxima on 2m and 2m+1 vertices, and antipodality and fixed-pair counts on 2m vertices. Unordered uniqueness and the general labelled count start at m = 4, with separate totals for m = 2 and 3. The nine statements have zero external mathematical hypotheses. No human mathematician has yet refereed the proof.",
+  "claims": [
+    {
+      "claim_id": "A1",
+      "informal_statement": "In any dissection `D` of an `n`-gon (`n >= 3`), every pair of vertices `(u, v)` has a unique shortest-path distance `k`, satisfying `2 * k <= n`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "lean_theorem": "PolygonDissectionShortestPaths.shortest_dist_exists_unique",
+      "lean_statement_sha256": "add437775b974fee0769dac7419f30a7110933f5e4c100c79d2e62602a6e1314",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_dist_exists_unique"
+    },
+    {
+      "claim_id": "C1",
+      "informal_statement": "In any dissection `D` of an `n`-gon (`n >= 3`), if `d_D(u, v) = k`, then `sigma_D(u, v) <= F_{k+1}`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.shortest_paths_le_fib",
+      "lean_statement_sha256": "0569ce03d748557bf3c244eb8ae105e9109d02dc840a6c37495caccce09e5f46",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_paths_le_fib"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "For every integer `m >= 2`, the maximum shortest-path count over all dissections `D` of the `2m`-gon and all vertex pairs `(u, v)` is `F_{m+1}` (every pair satisfies `sigma_D(u, v) <= F_{m+1}`, and some `(D, u, v)` attains `F_{m+1}`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.max_shortest_paths_even",
+      "lean_statement_sha256": "75fe2794effc05c1ecd831d9f5690d1093a4e0f56b722315e9c4b94a55ba741d",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_even"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "For every integer `m >= 2`, the maximum shortest-path count over all dissections `D` of the `(2m + 1)`-gon and all vertex pairs `(u, v)` is `F_{m+1}` (every pair satisfies `sigma_D(u, v) <= F_{m+1}`, and some `(D, u, v)` attains `F_{m+1}`).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.max_shortest_paths_odd",
+      "lean_statement_sha256": "af55936a2f8629bf2aa0056475662462bc7e4a925799e7038f1c3c5a1b6cba91",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_odd"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "For every integer `m >= 2`, if a dissection `D` of the `2m`-gon and pair `(u, v)` attain `sigma_D(u, v) = F_{m+1}`, then `u` and `v` are antipodal (`u + m = v` or `v + m = u`) and `d_D(u, v) = m`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.extremal_pair_antipodal",
+      "lean_statement_sha256": "52ed788bdb3cc3e6f1d2538c9ae04fc12b8289e1dc0855d62944fde8dabded71",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_antipodal"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "For every integer `m >= 2` and every fixed antipodal pair `(u, v)` of the `2m`-gon, the number of dissections `D` with `sigma_D(u, v) = F_{m+1}` is `2` when `m = 2` and `2^m` when `m >= 3`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+      "lean_statement_sha256": "6d0167ff4dbe0a47642a0cc8b990bc64fa81df1cb2e1a7811243a8789eb6f3ce",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_for_antipodal_pair"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "For every integer `m >= 4`, if a dissection `D` of the `2m`-gon attains `sigma_D(u, v) = F_{m+1}` and `sigma_D(u', v') = F_{m+1}`, then `(u', v') = (u, v)` or `(u', v') = (v, u)`.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.extremal_pair_unique",
+      "lean_statement_sha256": "590a1ce76a1159ab68ec904cd4c86bb1d1b08b8eefa5e5d8addb663b6c9932b4",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_unique"
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "For every integer `m >= 4`, exactly `m * 2^m` labelled dissections of the `2m`-gon attain the maximum shortest-path count `F_{m+1}` for at least one vertex pair.",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+      "lean_statement_sha256": "4e8807608e3f7289682559a859bc092206fad8e43fb889d085f18e59e88fcde8",
+      "witness_coverage": "required",
+      "nonvacuous_witness": "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_dissections_ge_four"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "The number of labelled dissections attaining the maximum shortest-path count `F_{m+1}` for at least one vertex pair is `3` for `m = 2` (the square) and `21` for `m = 3` (the hexagon).",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "lean_theorem": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+      "lean_statement_sha256": "395269702a079acb3fb60c96cd952dc32b990871901364b8667ad2efaf347ff0",
+      "witness_coverage": "inapplicable",
+      "nonvacuous_witness": null
+    }
+  ],
+  "external_hypotheses": [],
+  "open_problems": [],
+  "footgun_signoffs": [
+    {
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+      "kind": "junk_value_api",
+      "justification": "For each fixed m ≥ 4, Sym2 (Fin (2 * m)) is the image of a finite Cartesian square under the unordered-pair quotient. Its finsets form a finite power set. IsExtremalDissection restricts that finite type by a proposition, so Nat.card counts labelled sets D once even if several pairs witness attainment. There is no infinite-type fallback."
+    },
+    {
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+      "kind": "junk_value_api",
+      "justification": "Both Nat.card arguments are finite. Sym2 (Fin 4) and Sym2 (Fin 6) are quotients of finite squares, with 10 and 21 unordered pairs including repeats, respectively. Their finset types have at most 2^10 and 2^21 members. Restricting each by IsExtremalDissection retains finiteness and counts each D once, even with multiple extremal pairs. Neither count can use the infinite-type fallback."
+    },
+    {
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+      "kind": "junk_value_api",
+      "justification": "For each m ≥ 2, Fin (2 * m) is finite, hence so is its unordered square Sym2 and the type of all subsets represented by Finset. With u,v fixed, IsExtremalPair cuts out a finite subtype of those sets. Nat.card counts only the qualifying D, without multiplying by orientations or proof witnesses. The infinite-type fallback is unreachable in both branches."
+    },
+    {
+      "declaration": "PolygonDissectionShortestPaths.walkCount",
+      "kind": "junk_value_api",
+      "justification": "For fixed n and k, the functions Fin (k + 1) → Fin n form a finite type of size n^(k+1). IsWalk restricts it by endpoint and adjacency propositions. Nat.card therefore counts distinct vertex sequences, with zero only for an empty subtype. At k = 0 there is exactly one sequence if u = v and none otherwise. No infinite-type fallback applies."
+    }
+  ],
+  "shipped_source_files": 7
+}

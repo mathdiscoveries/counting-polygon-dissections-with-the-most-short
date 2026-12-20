@@ -1,0 +1,183 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.ChordsCross",
+      "type": "(n : ℕ) → Sym2 (Fin n) → Sym2 (Fin n) → Prop",
+      "value": "fun (n : ℕ) (e₁ e₂ : Sym2 (Fin n)) =>\n  ∃ (a : Fin n) (b : Fin n) (c : Fin n) (d : Fin n),\n    e₁ = s(a, b) ∧ e₂ = s(c, d) ∧ PolygonDissectionShortestPaths.PairsCross n a b c d"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.DissectionAdj",
+      "type": "(n : ℕ) → Finset (Sym2 (Fin n)) → Fin n → Fin n → Prop",
+      "value": "fun (n : ℕ) (D : Finset (Sym2 (Fin n))) (u v : Fin n) =>\n  PolygonDissectionShortestPaths.IsBoundaryAdj n u v ∨ s(u, v) ∈ D"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.HasShortestPathCount",
+      "type": "(n : ℕ) → Finset (Sym2 (Fin n)) → Fin n → Fin n → ℕ → Prop",
+      "value": "fun (n : ℕ) (D : Finset (Sym2 (Fin n))) (u v : Fin n) (s : ℕ) =>\n  ∃ (k : ℕ),\n    PolygonDissectionShortestPaths.IsShortestDist n D u v k ∧ PolygonDissectionShortestPaths.walkCount n D k u v = s"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsAntipodal",
+      "type": "(m : ℕ) → Fin (2 * m) → Fin (2 * m) → Prop",
+      "value": "fun (m : ℕ) (u v : Fin (2 * m)) => ↑u + m = ↑v ∨ ↑v + m = ↑u",
+      "value_typed": "fun (m : ℕ) (u v : Fin (2 * m)) => (↑u : ℕ) + m = (↑v : ℕ) ∨ (↑v : ℕ) + m = (↑u : ℕ)"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsBoundaryAdj",
+      "type": "(n : ℕ) → Fin n → Fin n → Prop",
+      "value": "fun (n : ℕ) (u v : Fin n) => (↑u + 1 = ↑v ∨ ↑u + 1 = n ∧ ↑v = 0) ∨ ↑v + 1 = ↑u ∨ ↑v + 1 = n ∧ ↑u = 0",
+      "value_typed": "fun (n : ℕ) (u v : Fin n) =>\n  ((↑u : ℕ) + 1 = (↑v : ℕ) ∨ (↑u : ℕ) + 1 = n ∧ (↑v : ℕ) = 0) ∨\n    (↑v : ℕ) + 1 = (↑u : ℕ) ∨ (↑v : ℕ) + 1 = n ∧ (↑u : ℕ) = 0"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsDiagonal",
+      "type": "(n : ℕ) → Sym2 (Fin n) → Prop",
+      "value": "fun (n : ℕ) (e : Sym2 (Fin n)) =>\n  ∃ (u : Fin n) (v : Fin n), e = s(u, v) ∧ PolygonDissectionShortestPaths.IsDiagonalPair n u v"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsDiagonalPair",
+      "type": "(n : ℕ) → Fin n → Fin n → Prop",
+      "value": "fun (n : ℕ) (u v : Fin n) => u ≠ v ∧ ¬PolygonDissectionShortestPaths.IsBoundaryAdj n u v"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsDissection",
+      "type": "(n : ℕ) → Finset (Sym2 (Fin n)) → Prop",
+      "value": "fun (n : ℕ) (D : Finset (Sym2 (Fin n))) =>\n  (∀ e ∈ D, PolygonDissectionShortestPaths.IsDiagonal n e) ∧\n    ∀ e₁ ∈ D, ∀ e₂ ∈ D, ¬PolygonDissectionShortestPaths.ChordsCross n e₁ e₂"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsExtremalDissection",
+      "type": "(m : ℕ) → Finset (Sym2 (Fin (2 * m))) → Prop",
+      "value": "fun (m : ℕ) (D : Finset (Sym2 (Fin (2 * m)))) =>\n  PolygonDissectionShortestPaths.IsDissection (2 * m) D ∧\n    ∃ (u : Fin (2 * m)) (v : Fin (2 * m)),\n      PolygonDissectionShortestPaths.HasShortestPathCount (2 * m) D u v (Nat.fib (m + 1))"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsExtremalPair",
+      "type": "(m : ℕ) → Finset (Sym2 (Fin (2 * m))) → Fin (2 * m) → Fin (2 * m) → Prop",
+      "value": "fun (m : ℕ) (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)) =>\n  PolygonDissectionShortestPaths.IsDissection (2 * m) D ∧\n    PolygonDissectionShortestPaths.HasShortestPathCount (2 * m) D u v (Nat.fib (m + 1))"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsShortestDist",
+      "type": "(n : ℕ) → Finset (Sym2 (Fin n)) → Fin n → Fin n → ℕ → Prop",
+      "value": "fun (n : ℕ) (D : Finset (Sym2 (Fin n))) (u v : Fin n) (k : ℕ) =>\n  (∃ (p : Fin (k + 1) → Fin n), PolygonDissectionShortestPaths.IsWalk n D k u v p) ∧\n    ∀ j < k, ¬∃ (p : Fin (j + 1) → Fin n), PolygonDissectionShortestPaths.IsWalk n D j u v p"
+    },
+    {
+      "equations": [
+        {
+          "name": "PolygonDissectionShortestPaths.IsWalk.eq_1",
+          "statement": "∀ (n : ℕ) (D : Finset (Sym2 (Fin n))) (k : ℕ) (u v : Fin n) (p : Fin (k + 1) → Fin n), PolygonDissectionShortestPaths.IsWalk n D k u v p = (p 0 = u ∧ p (Fin.last k) = v ∧ ∀ (i : Fin k), PolygonDissectionShortestPaths.DissectionAdj n D (p i.castSucc) (p i.succ))"
+        }
+      ],
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.IsWalk",
+      "type": "(n : ℕ) → Finset (Sym2 (Fin n)) → (k : ℕ) → Fin n → Fin n → (Fin (k + 1) → Fin n) → Prop",
+      "value": "fun (n : ℕ) (D : Finset (Sym2 (Fin n))) (k : ℕ) (u v : Fin n) (p : Fin (k + 1) → Fin n) =>\n  p 0 = u ∧\n    p (Fin.last k) = v ∧ ∀ (i : Fin k), PolygonDissectionShortestPaths.DissectionAdj n D (p i.castSucc) (p i.succ)"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.PairsCross",
+      "type": "(n : ℕ) → Fin n → Fin n → Fin n → Fin n → Prop",
+      "value": "fun (n : ℕ) (a b c d : Fin n) =>\n  PolygonDissectionShortestPaths.StrictlyBetween n a b c ∧ PolygonDissectionShortestPaths.StrictlyBetween n b a d ∨\n    PolygonDissectionShortestPaths.StrictlyBetween n a b d ∧ PolygonDissectionShortestPaths.StrictlyBetween n b a c"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.StrictlyBetween",
+      "type": "(n : ℕ) → Fin n → Fin n → Fin n → Prop",
+      "value": "fun (n : ℕ) (u v w : Fin n) => ↑u < ↑w ∧ ↑w < ↑v ∨ ↑v < ↑u ∧ (↑u < ↑w ∨ ↑w < ↑v)",
+      "value_typed": "fun (n : ℕ) (u v w : Fin n) =>\n  (↑u : ℕ) < (↑w : ℕ) ∧ (↑w : ℕ) < (↑v : ℕ) ∨ (↑v : ℕ) < (↑u : ℕ) ∧ ((↑u : ℕ) < (↑w : ℕ) ∨ (↑w : ℕ) < (↑v : ℕ))"
+    },
+    {
+      "kind": "def",
+      "name": "PolygonDissectionShortestPaths.walkCount",
+      "type": "(n : ℕ) → Finset (Sym2 (Fin n)) → ℕ → Fin n → Fin n → ℕ",
+      "value": "fun (n : ℕ) (D : Finset (Sym2 (Fin n))) (k : ℕ) (u v : Fin n) =>\n  Nat.card { p : Fin (k + 1) → Fin n // PolygonDissectionShortestPaths.IsWalk n D k u v p }"
+    }
+  ],
+  "footguns": [
+    {
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    },
+    {
+      "declaration": "PolygonDissectionShortestPaths.walkCount",
+      "details": [
+        "Nat.card"
+      ],
+      "kind": "junk_value_api"
+    }
+  ],
+  "kind": "fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+      "statement": "∀ (m : ℕ), 4 ≤ m → Nat.card { D : Finset (Sym2 (Fin (2 * m))) // PolygonDissectionShortestPaths.IsExtremalDissection m D } = m * 2 ^ m",
+      "statement_sha256": "4e8807608e3f7289682559a859bc092206fad8e43fb889d085f18e59e88fcde8"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+      "statement": "Nat.card { D : Finset (Sym2 (Fin 4)) // PolygonDissectionShortestPaths.IsExtremalDissection 2 D } = 3 ∧ Nat.card { D : Finset (Sym2 (Fin 6)) // PolygonDissectionShortestPaths.IsExtremalDissection 3 D } = 21",
+      "statement_sha256": "395269702a079acb3fb60c96cd952dc32b990871901364b8667ad2efaf347ff0"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+      "statement": "∀ (m : ℕ), 2 ≤ m → ∀ (u v : Fin (2 * m)), PolygonDissectionShortestPaths.IsAntipodal m u v → Nat.card { D : Finset (Sym2 (Fin (2 * m))) // PolygonDissectionShortestPaths.IsExtremalPair m D u v } = if m = 2 then 2 else 2 ^ m",
+      "statement_sha256": "6d0167ff4dbe0a47642a0cc8b990bc64fa81df1cb2e1a7811243a8789eb6f3ce"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.extremal_pair_antipodal",
+      "statement": "∀ (m : ℕ), 2 ≤ m → ∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)), PolygonDissectionShortestPaths.IsExtremalPair m D u v → PolygonDissectionShortestPaths.IsAntipodal m u v ∧ PolygonDissectionShortestPaths.IsShortestDist (2 * m) D u v m",
+      "statement_sha256": "52ed788bdb3cc3e6f1d2538c9ae04fc12b8289e1dc0855d62944fde8dabded71"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.extremal_pair_unique",
+      "statement": "∀ (m : ℕ), 4 ≤ m → ∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v u' v' : Fin (2 * m)), PolygonDissectionShortestPaths.IsExtremalPair m D u v → PolygonDissectionShortestPaths.IsExtremalPair m D u' v' → u' = u ∧ v' = v ∨ u' = v ∧ v' = u",
+      "statement_sha256": "590a1ce76a1159ab68ec904cd4c86bb1d1b08b8eefa5e5d8addb663b6c9932b4"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.max_shortest_paths_even",
+      "statement": "∀ (m : ℕ), 2 ≤ m → (∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)) (s : ℕ), PolygonDissectionShortestPaths.IsDissection (2 * m) D → PolygonDissectionShortestPaths.HasShortestPathCount (2 * m) D u v s → s ≤ Nat.fib (m + 1)) ∧ ∃ (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)), PolygonDissectionShortestPaths.IsExtremalPair m D u v",
+      "statement_sha256": "75fe2794effc05c1ecd831d9f5690d1093a4e0f56b722315e9c4b94a55ba741d"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.max_shortest_paths_odd",
+      "statement": "∀ (m : ℕ), 2 ≤ m → (∀ (D : Finset (Sym2 (Fin (2 * m + 1)))) (u v : Fin (2 * m + 1)) (s : ℕ), PolygonDissectionShortestPaths.IsDissection (2 * m + 1) D → PolygonDissectionShortestPaths.HasShortestPathCount (2 * m + 1) D u v s → s ≤ Nat.fib (m + 1)) ∧ ∃ (D : Finset (Sym2 (Fin (2 * m + 1)))) (u : Fin (2 * m + 1)) (v : Fin (2 * m + 1)), PolygonDissectionShortestPaths.IsDissection (2 * m + 1) D ∧ PolygonDissectionShortestPaths.HasShortestPathCount (2 * m + 1) D u v (Nat.fib (m + 1))",
+      "statement_sha256": "af55936a2f8629bf2aa0056475662462bc7e4a925799e7038f1c3c5a1b6cba91"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.shortest_dist_exists_unique",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (D : Finset (Sym2 (Fin n))), PolygonDissectionShortestPaths.IsDissection n D → ∀ (u v : Fin n), ∃ (k : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k ∧ 2 * k ≤ n ∧ ∀ (k' : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k' → k' = k",
+      "statement_sha256": "add437775b974fee0769dac7419f30a7110933f5e4c100c79d2e62602a6e1314"
+    },
+    {
+      "name": "PolygonDissectionShortestPaths.shortest_paths_le_fib",
+      "statement": "∀ (n : ℕ), 3 ≤ n → ∀ (D : Finset (Sym2 (Fin n))), PolygonDissectionShortestPaths.IsDissection n D → ∀ (u v : Fin n) (k : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k → PolygonDissectionShortestPaths.walkCount n D k u v ≤ Nat.fib (k + 1)",
+      "statement_sha256": "0569ce03d748557bf3c244eb8ae105e9109d02dc840a6c37495caccce09e5f46"
+    }
+  ]
+}

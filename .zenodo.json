@@ -1,0 +1,78 @@
+{
+  "title": "Counting Polygon Dissections with the Most Shortest Paths (Lean 4 Formalization)",
+  "upload_type": "software",
+  "description": "Unconditional pure-kernel Lean 4 (v4.35.0, targeted Mathlib imports) formalization with 9 compared theorems (A1, C1-C8) proving that among all labelled dissections of a convex n-gon (any set of pairwise non-crossing diagonals, empty set and triangulations included), any pair at distance k has at most F_{k+1} shortest paths (C1) and the maximum is M(2m) = M(2m+1) = F_{m+1} for m >= 2 (C2-C3; implied by Wang, Gyori, Tompkins, and Zhao, arXiv:2604.11525 Section 4, with the rung-free alternating 4-chain witness also exhibited in Short and Walker, arXiv:1310.1585v2 Theorem 6.1 / Figure 6.2(c)); on the 2m-gon, every maximizing pair is antipodal at distance m (C4), each fixed antipodal pair admits 2^m maximizers for m >= 3 and 2 for m = 2 (C5; characterized as alternating-slant ladders with free rungs by the supporting library theorem extremal_zero_m_iff_buildAltLadder in LaddersAndCounting.lean, outside Comparator selection), and for m >= 4 each maximizer has a unique maximizing pair (C6), yielding exact counts m * 2^m (C7), 3 for m = 2, and 21 for m = 3 (C8). Zero sorry outside Challenge.lean stubs, zero native_decide, zero external hypotheses, standard axioms only across 83 listed public theorems and lemmas in Verify.lean. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short",
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "formalization",
+    "graph theory",
+    "polygon dissections",
+    "outerplanar graphs",
+    "shortest paths",
+    "Fibonacci numbers"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2604.11525",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1310.1585",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2609.02334",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1038/srep25621",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2311.10014",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2604.04907",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2102.11746",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1608.08322",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oeis.org/A103609",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://oeis.org/A036289",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

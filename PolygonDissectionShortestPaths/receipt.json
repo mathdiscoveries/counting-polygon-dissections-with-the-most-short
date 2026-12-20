@@ -1,0 +1,1395 @@
+{
+  "status": "PASS",
+  "verify_file": "PolygonDissectionShortestPaths/Verify.lean",
+  "print_axioms_statements": 83,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 161,
+      "kind": "junk_value_api",
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+      "api": "Nat.card",
+      "snippet": "Nat.card {D : Finset (Sym2 (Fin (2 * m))) // IsExtremalDissection m D} = m * 2 ^ m",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 167,
+      "kind": "junk_value_api",
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+      "api": "Nat.card",
+      "snippet": "Nat.card {D : Finset (Sym2 (Fin 4)) // IsExtremalDissection 2 D} = 3 ∧",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 146,
+      "kind": "junk_value_api",
+      "declaration": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+      "api": "Nat.card",
+      "snippet": "Nat.card {D : Finset (Sym2 (Fin (2 * m))) // IsExtremalPair m D u v} =",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 80,
+      "kind": "junk_value_api",
+      "declaration": "PolygonDissectionShortestPaths.walkCount",
+      "api": "Nat.card",
+      "snippet": "Nat.card {p : Fin (k + 1) → Fin n // IsWalk n D k u v p}",
+      "details": [
+        "Nat.card"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 9,
+    "exact_lean_claims": 9,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 9,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "PolygonDissectionShortestPaths",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PolygonDissectionShortestPaths/Sanity.lean",
+  "source_files": 7,
+  "sources_sha256": "f7e20c71320fa70ea7b70ac5d4cf1597cf4d0efe27d21859de469aa0ac1fda81",
+  "per_file_sha256": {
+    "PolygonDissectionShortestPaths.lean": "f1214437b0fb3b390b32aefb3d0a6ddc098a528ae8a77cc6775c71bccb12d965",
+    "PolygonDissectionShortestPaths/Defs.lean": "358eb4f843c4d6048fe91e5abd2f5c4d11d0f2819f94573e2db8420495a0eddd",
+    "PolygonDissectionShortestPaths/LaddersAndCounting.lean": "7ba7cbcfa2938912e4a19080b131212e031a6508bf633b31cd50434152cfcffe",
+    "PolygonDissectionShortestPaths/Sanity.lean": "f96ba046df89d242e3a37d17889dd92ae94b47d5bfb6b9d2db176ef23b36396f",
+    "PolygonDissectionShortestPaths/SeparationAndFibonacci.lean": "edf52d491dda955b8108cb7375b9f2c15bf0a739f9efd1e2bb909e80e1fa60ea",
+    "PolygonDissectionShortestPaths/SmallAndOdd.lean": "d55761f658192deca2159f83e5d4ad0704ee661531cd8bbf2eeda2b3e1dd29fe",
+    "PolygonDissectionShortestPaths/Verify.lean": "ca3f6986d3c691ddae2c877e32cfc2d53a26ab0cb4d4132ca9cfeafde1d63133"
+  },
+  "inputs_sha256": {
+    "PolygonDissectionShortestPaths/Verify.lean": "ca3f6986d3c691ddae2c877e32cfc2d53a26ab0cb4d4132ca9cfeafde1d63133",
+    "PolygonDissectionShortestPaths.lean": "f1214437b0fb3b390b32aefb3d0a6ddc098a528ae8a77cc6775c71bccb12d965",
+    "PolygonDissectionShortestPaths/Defs.lean": "358eb4f843c4d6048fe91e5abd2f5c4d11d0f2819f94573e2db8420495a0eddd",
+    "PolygonDissectionShortestPaths/LaddersAndCounting.lean": "7ba7cbcfa2938912e4a19080b131212e031a6508bf633b31cd50434152cfcffe",
+    "PolygonDissectionShortestPaths/SeparationAndFibonacci.lean": "edf52d491dda955b8108cb7375b9f2c15bf0a739f9efd1e2bb909e80e1fa60ea",
+    "PolygonDissectionShortestPaths/SmallAndOdd.lean": "d55761f658192deca2159f83e5d4ad0704ee661531cd8bbf2eeda2b3e1dd29fe",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d1e0cac800e4ed74df11b41eb4e9df8bb982450688e605574da15827bdada645"
+  },
+  "per_file_code_signatures": {
+    "PolygonDissectionShortestPaths.lean": {
+      "code_sha256": "971e6efb14a86b236a83c14c0d5ac9ae0a9de89d74c5c27b66183ae6e3081f93",
+      "code_lines": 5,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PolygonDissectionShortestPaths/Defs.lean": {
+      "code_sha256": "8890b66c55099ac5ecec29e3c76a5a4d614e21a9999468185fdd99f968778b57",
+      "code_lines": 45,
+      "doc_slots": [
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          13,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          35,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          39,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PolygonDissectionShortestPaths/LaddersAndCounting.lean": {
+      "code_sha256": "449da5ff915ad0b8c0bbac2396847523baf41a24198a87404a9d89685678eb6d",
+      "code_lines": 1860,
+      "doc_slots": [
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          276,
+          false,
+          "mod_doc"
+        ],
+        [
+          422,
+          false,
+          "decl_doc"
+        ],
+        [
+          425,
+          false,
+          "decl_doc"
+        ],
+        [
+          574,
+          false,
+          "mod_doc"
+        ],
+        [
+          574,
+          false,
+          "decl_doc"
+        ],
+        [
+          706,
+          false,
+          "decl_doc"
+        ],
+        [
+          811,
+          false,
+          "decl_doc"
+        ],
+        [
+          854,
+          false,
+          "decl_doc"
+        ],
+        [
+          1012,
+          false,
+          "decl_doc"
+        ],
+        [
+          1020,
+          false,
+          "decl_doc"
+        ],
+        [
+          1066,
+          false,
+          "decl_doc"
+        ],
+        [
+          1242,
+          false,
+          "mod_doc"
+        ],
+        [
+          1475,
+          false,
+          "decl_doc"
+        ],
+        [
+          1565,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PolygonDissectionShortestPaths/Sanity.lean": {
+      "code_sha256": "b6129caa96471b5083b681e8548767399fee4cff1af459836c4cab0829d4d828",
+      "code_lines": 225,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          190,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PolygonDissectionShortestPaths/SeparationAndFibonacci.lean": {
+      "code_sha256": "3e1b36045d83e500e65842b498addf11123c7926df24224229c356d2eeac5a94",
+      "code_lines": 737,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          89,
+          false,
+          "mod_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          132,
+          false,
+          "decl_doc"
+        ],
+        [
+          156,
+          false,
+          "mod_doc"
+        ],
+        [
+          224,
+          false,
+          "decl_doc"
+        ],
+        [
+          364,
+          false,
+          "mod_doc"
+        ],
+        [
+          396,
+          false,
+          "decl_doc"
+        ],
+        [
+          437,
+          false,
+          "mod_doc"
+        ],
+        [
+          437,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PolygonDissectionShortestPaths/SmallAndOdd.lean": {
+      "code_sha256": "f8fc2bf5bd1894c08b380c58665688d1e053ad72f45d3252444634bed69a4e69",
+      "code_lines": 879,
+      "doc_slots": [
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "mod_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          38,
+          false,
+          "decl_doc"
+        ],
+        [
+          384,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PolygonDissectionShortestPaths/Verify.lean": {
+      "code_sha256": "ca0adc980efd37f6e2d4cbdbabfd69ff815586e19d2a218de564ba0338c7cafa",
+      "code_lines": 168,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "d1e0cac800e4ed74df11b41eb4e9df8bb982450688e605574da15827bdada645",
+    "lakefile.toml": "858807118de2144498d2a7b7534341b6dcb44e353a71f32a5ca8a755cfefc50a"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "PolygonDissectionShortestPaths.Sanity.isDiagonalPair_neg",
+      "PolygonDissectionShortestPaths.Sanity.pairsCross_pos",
+      "PolygonDissectionShortestPaths.Sanity.isExtremalDissection_pos",
+      "PolygonDissectionShortestPaths.Sanity.walkCount_neg",
+      "PolygonDissectionShortestPaths.Sanity.walkCount_pos",
+      "PolygonDissectionShortestPaths.Sanity.isShortestDist_pos",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_paths_le_fib",
+      "PolygonDissectionShortestPaths.Sanity.strictlyBetween_neg",
+      "PolygonDissectionShortestPaths.Sanity.isExtremalPair_pos",
+      "PolygonDissectionShortestPaths.Sanity.isDissection_pos",
+      "PolygonDissectionShortestPaths.Sanity.isExtremalPair_neg",
+      "PolygonDissectionShortestPaths.Sanity.hasShortestPathCount_pos",
+      "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos",
+      "PolygonDissectionShortestPaths.Sanity.isDissection_neg",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_unique",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_for_antipodal_pair",
+      "PolygonDissectionShortestPaths.Sanity.chordsCross_pos",
+      "PolygonDissectionShortestPaths.Sanity.hasShortestPathCount_neg",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_odd",
+      "PolygonDissectionShortestPaths.Sanity.isAntipodal_neg",
+      "PolygonDissectionShortestPaths.Sanity.isDiagonalPair_pos",
+      "PolygonDissectionShortestPaths.Sanity.isWalk_pos",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_dist_exists_unique",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_antipodal",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_dissections_ge_four",
+      "PolygonDissectionShortestPaths.Sanity.isShortestDist_neg",
+      "PolygonDissectionShortestPaths.Sanity.chordsCross_neg",
+      "PolygonDissectionShortestPaths.Sanity.dissectionAdj_neg",
+      "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos",
+      "PolygonDissectionShortestPaths.Sanity.isDiagonal_pos",
+      "PolygonDissectionShortestPaths.Sanity.isWalk_neg",
+      "PolygonDissectionShortestPaths.Sanity.isExtremalDissection_neg",
+      "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg",
+      "PolygonDissectionShortestPaths.Sanity.isDiagonal_neg",
+      "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos",
+      "PolygonDissectionShortestPaths.Sanity.pairsCross_neg",
+      "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_even",
+      "PolygonDissectionShortestPaths.Sanity.dissectionAdj_pos"
+    ],
+    "nonvacuous_witnesses": 8,
+    "positive_tests": 15,
+    "negative_tests": 15,
+    "errors": []
+  },
+  "declarations_verified": 83,
+  "axioms_stdout_sha256": "bb03b7f962fa42ac39e0876dd5ca9c4dfe037e7ac2b0989ab403babad872704b",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (D : Finset (Sym2 (Fin n))),       PolygonDissectionShortestPaths.IsDissection n D →         ∀ (u v : Fin n),           Exists fun k =>             And (PolygonDissectionShortestPaths.IsShortestDist n D u v k)               (And (instLENat.le (instHMul.hMul 2 k) n)                 (∀ (k' : Nat), PolygonDissectionShortestPaths.IsShortestDist n D u v k' → Eq k' k))",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "∀ (n : Nat),   instLENat.le 3 n →     ∀ (D : Finset (Sym2 (Fin n))),       PolygonDissectionShortestPaths.IsDissection n D →         ∀ (u v : Fin n) (k : Nat),           PolygonDissectionShortestPaths.IsShortestDist n D u v k →             instLENat.le (PolygonDissectionShortestPaths.walkCount n D k u v) (Nat.fib (instHAdd.hAdd k 1))",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "∀ (m : Nat),   instLENat.le 2 m →     And       (∀ (D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))) (u v : Fin (instHMul.hMul 2 m)) (s : Nat),         PolygonDissectionShortestPaths.IsDissection (instHMul.hMul 2 m) D →           PolygonDissectionShortestPaths.HasShortestPathCount (instHMul.hMul 2 m) D u v s →             instLENat.le s (Nat.fib (instHAdd.hAdd m 1)))       (Exists fun D => Exists fun u => Exists fun v => PolygonDissectionShortestPaths.IsExtremalPair m D u v)",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "∀ (m : Nat),   instLENat.le 2 m →     And       (∀ (D : Finset (Sym2 (Fin (instHAdd.hAdd (instHMul.hMul 2 m) 1))))         (u v : Fin (instHAdd.hAdd (instHMul.hMul 2 m) 1)) (s : Nat),         PolygonDissectionShortestPaths.IsDissection (instHAdd.hAdd (instHMul.hMul 2 m) 1) D →           PolygonDissectionShortestPaths.HasShortestPathCount (instHAdd.hAdd (instHMul.hMul 2 m) 1) D u v s →             instLENat.le s (Nat.fib (instHAdd.hAdd m 1)))       (Exists fun D =>         Exists fun u =>           Exists fun v =>             And (PolygonDissectionShortestPaths.IsDissection (instHAdd.hAdd (instHMul.hMul 2 m) 1) D)               (PolygonDissectionShortestPaths.HasShortestPathCount (instHAdd.hAdd (instHMul.hMul 2 m) 1) D u v                 (Nat.fib (instHAdd.hAdd m 1))))",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "∀ (m : Nat),   instLENat.le 2 m →     ∀ (D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))) (u v : Fin (instHMul.hMul 2 m)),       PolygonDissectionShortestPaths.IsExtremalPair m D u v →         And (PolygonDissectionShortestPaths.IsAntipodal m u v)           (PolygonDissectionShortestPaths.IsShortestDist (instHMul.hMul 2 m) D u v m)",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "∀ (m : Nat),   instLENat.le 2 m →     ∀ (u v : Fin (instHMul.hMul 2 m)),       PolygonDissectionShortestPaths.IsAntipodal m u v →         Eq (Nat.card (Subtype fun D => PolygonDissectionShortestPaths.IsExtremalPair m D u v))           (ite (Eq m 2) 2 (instHPow.hPow 2 m))",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "∀ (m : Nat),   instLENat.le 4 m →     ∀ (D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))) (u v u' v' : Fin (instHMul.hMul 2 m)),       PolygonDissectionShortestPaths.IsExtremalPair m D u v →         PolygonDissectionShortestPaths.IsExtremalPair m D u' v' → Or (And (Eq u' u) (Eq v' v)) (And (Eq u' v) (Eq v' u))",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "∀ (m : Nat),   instLENat.le 4 m →     Eq (Nat.card (Subtype fun D => PolygonDissectionShortestPaths.IsExtremalDissection m D))       (instHMul.hMul m (instHPow.hPow 2 m))",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "And (Eq (Nat.card (Subtype fun D => PolygonDissectionShortestPaths.IsExtremalDissection 2 D)) 3)   (Eq (Nat.card (Subtype fun D => PolygonDissectionShortestPaths.IsExtremalDissection 3 D)) 21)",
+      "PolygonDissectionShortestPaths.clockwiseDist_lt": "∀ (n : Nat) (u v : Fin n), instLTNat.lt (PolygonDissectionShortestPaths.clockwiseDist n u v) n",
+      "PolygonDissectionShortestPaths.clockwiseDist_eq_zero_iff": "∀ (n : Nat) (u v : Fin n), Iff (Eq (PolygonDissectionShortestPaths.clockwiseDist n u v) 0) (Eq u v)",
+      "PolygonDissectionShortestPaths.clockwiseDist_pos_of_ne": "∀ {n : Nat} {u v : Fin n}, Ne u v → instLTNat.lt 0 (PolygonDissectionShortestPaths.clockwiseDist n u v)",
+      "PolygonDissectionShortestPaths.clockwiseDist_add_symm": "∀ {n : Nat} {u v : Fin n},   Ne u v →     Eq       (instHAdd.hAdd (PolygonDissectionShortestPaths.clockwiseDist n u v)         (PolygonDissectionShortestPaths.clockwiseDist n v u))       n",
+      "PolygonDissectionShortestPaths.strictlyBetween_iff_clockwiseDist": "∀ {n : Nat} (u v w : Fin n),   Iff (PolygonDissectionShortestPaths.StrictlyBetween n u v w)     (And (instLTNat.lt 0 (PolygonDissectionShortestPaths.clockwiseDist n u w))       (instLTNat.lt (PolygonDissectionShortestPaths.clockwiseDist n u w)         (PolygonDissectionShortestPaths.clockwiseDist n u v)))",
+      "PolygonDissectionShortestPaths.strictlyBetween_irrefl_left": "∀ {n : Nat} (u v : Fin n), Not (PolygonDissectionShortestPaths.StrictlyBetween n u v u)",
+      "PolygonDissectionShortestPaths.strictlyBetween_irrefl_right": "∀ {n : Nat} (u v : Fin n), Not (PolygonDissectionShortestPaths.StrictlyBetween n u v v)",
+      "PolygonDissectionShortestPaths.strictlyBetween_ne": "∀ {n : Nat} {u v w : Fin n}, PolygonDissectionShortestPaths.StrictlyBetween n u v w → And (Ne w u) (Ne w v)",
+      "PolygonDissectionShortestPaths.strictlyBetween_asymm": "∀ {n : Nat} {u v w : Fin n},   PolygonDissectionShortestPaths.StrictlyBetween n u v w →     PolygonDissectionShortestPaths.StrictlyBetween n v u w → False",
+      "PolygonDissectionShortestPaths.strictlyBetween_trichotomy": "∀ {n : Nat} {u v w : Fin n},   Ne u v →     Ne w u →       Ne w v →         Or (PolygonDissectionShortestPaths.StrictlyBetween n u v w)           (PolygonDissectionShortestPaths.StrictlyBetween n v u w)",
+      "PolygonDissectionShortestPaths.strictlyBetween_rot_left": "∀ {n : Nat} {a b c d : Fin n},   PolygonDissectionShortestPaths.StrictlyBetween n a b c →     PolygonDissectionShortestPaths.StrictlyBetween n b a d →       And (PolygonDissectionShortestPaths.StrictlyBetween n c d b)         (PolygonDissectionShortestPaths.StrictlyBetween n d c a)",
+      "PolygonDissectionShortestPaths.strictlyBetween_trans_right": "∀ {n : Nat} {u v w z : Fin n},   PolygonDissectionShortestPaths.StrictlyBetween n u v w →     PolygonDissectionShortestPaths.StrictlyBetween n w v z →       And (PolygonDissectionShortestPaths.StrictlyBetween n u v z)         (PolygonDissectionShortestPaths.StrictlyBetween n u z w)",
+      "PolygonDissectionShortestPaths.strictlyBetween_trans_left": "∀ {n : Nat} {u v w z : Fin n},   PolygonDissectionShortestPaths.StrictlyBetween n u v w →     PolygonDissectionShortestPaths.StrictlyBetween n u w z →       And (PolygonDissectionShortestPaths.StrictlyBetween n u v z)         (PolygonDissectionShortestPaths.StrictlyBetween n z v w)",
+      "PolygonDissectionShortestPaths.strictlyBetween_of_clockwiseDist_between": "∀ {n : Nat} {u v w z : Fin n},   PolygonDissectionShortestPaths.StrictlyBetween n u v w →     PolygonDissectionShortestPaths.StrictlyBetween n u v z →       instLTNat.lt (PolygonDissectionShortestPaths.clockwiseDist n u z)           (PolygonDissectionShortestPaths.clockwiseDist n u w) →         And (PolygonDissectionShortestPaths.StrictlyBetween n u w z)           (PolygonDissectionShortestPaths.StrictlyBetween n z v w)",
+      "PolygonDissectionShortestPaths.isBoundaryAdj_symm": "∀ {n : Nat} {u v : Fin n},   PolygonDissectionShortestPaths.IsBoundaryAdj n u v → PolygonDissectionShortestPaths.IsBoundaryAdj n v u",
+      "PolygonDissectionShortestPaths.isBoundaryAdj_irrefl": "∀ {n : Nat}, instLENat.le 2 n → ∀ (u : Fin n), Not (PolygonDissectionShortestPaths.IsBoundaryAdj n u u)",
+      "PolygonDissectionShortestPaths.dissectionAdj_symm": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n},   PolygonDissectionShortestPaths.DissectionAdj n D u v → PolygonDissectionShortestPaths.DissectionAdj n D v u",
+      "PolygonDissectionShortestPaths.dissectionAdj_ne": "∀ {n : Nat},   instLENat.le 2 n →     ∀ {D : Finset (Sym2 (Fin n))},       PolygonDissectionShortestPaths.IsDissection n D →         ∀ {u v : Fin n}, PolygonDissectionShortestPaths.DissectionAdj n D u v → Ne u v",
+      "PolygonDissectionShortestPaths.not_strictlyBetween_of_boundaryAdj": "∀ {n : Nat} {x y a b : Fin n},   PolygonDissectionShortestPaths.IsBoundaryAdj n x y →     PolygonDissectionShortestPaths.StrictlyBetween n x y a →       PolygonDissectionShortestPaths.StrictlyBetween n y x b → False",
+      "PolygonDissectionShortestPaths.no_boundaryAdj_across": "∀ {n : Nat} {x y a b : Fin n},   PolygonDissectionShortestPaths.StrictlyBetween n x y a →     PolygonDissectionShortestPaths.StrictlyBetween n y x b → Not (PolygonDissectionShortestPaths.IsBoundaryAdj n a b)",
+      "PolygonDissectionShortestPaths.no_edge_across_adj": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))},   PolygonDissectionShortestPaths.IsDissection n D →     ∀ {x y a b : Fin n},       PolygonDissectionShortestPaths.DissectionAdj n D x y →         PolygonDissectionShortestPaths.StrictlyBetween n x y a →           PolygonDissectionShortestPaths.StrictlyBetween n y x b →             Not (PolygonDissectionShortestPaths.DissectionAdj n D a b)",
+      "PolygonDissectionShortestPaths.isBoundaryAdj_cwNext": "∀ {n : Nat} (hn : instLENat.le 1 n) (u : Fin n),   PolygonDissectionShortestPaths.IsBoundaryAdj n u (PolygonDissectionShortestPaths.cwNext hn u)",
+      "PolygonDissectionShortestPaths.isBoundaryAdj_ccwNext": "∀ {n : Nat} (hn : instLENat.le 1 n) (u : Fin n),   PolygonDissectionShortestPaths.IsBoundaryAdj n u (PolygonDissectionShortestPaths.ccwNext hn u)",
+      "PolygonDissectionShortestPaths.cwNext_strictlyBetween": "∀ {n : Nat} (hn : instLENat.le 3 n) {u v : Fin n},   Ne u v →     Not (PolygonDissectionShortestPaths.IsBoundaryAdj n u v) →       PolygonDissectionShortestPaths.StrictlyBetween n u v (PolygonDissectionShortestPaths.cwNext ⋯ u)",
+      "PolygonDissectionShortestPaths.ccwNext_strictlyBetween": "∀ {n : Nat} (hn : instLENat.le 3 n) {u v : Fin n},   Ne u v →     Not (PolygonDissectionShortestPaths.IsBoundaryAdj n u v) →       PolygonDissectionShortestPaths.StrictlyBetween n v u (PolygonDissectionShortestPaths.ccwNext ⋯ u)",
+      "PolygonDissectionShortestPaths.walk_refl": "∀ {n : Nat} (D : Finset (Sym2 (Fin n))) (u : Fin n), PolygonDissectionShortestPaths.IsWalk n D 0 u u fun x => u",
+      "PolygonDissectionShortestPaths.walk_single": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n},   PolygonDissectionShortestPaths.DissectionAdj n D u v →     PolygonDissectionShortestPaths.IsWalk n D 1 u v fun i => ite (Eq i 0) u v",
+      "PolygonDissectionShortestPaths.walk_cons": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k : Nat} {u w v : Fin n},   PolygonDissectionShortestPaths.DissectionAdj n D u w →     ∀ {q : Fin (instHAdd.hAdd k 1) → Fin n},       PolygonDissectionShortestPaths.IsWalk n D k w v q →         PolygonDissectionShortestPaths.IsWalk n D (instHAdd.hAdd k 1) u v (Fin.cons u q)",
+      "PolygonDissectionShortestPaths.walk_tail": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k : Nat} {u v : Fin n} {p : Fin (instHAdd.hAdd k 2) → Fin n},   PolygonDissectionShortestPaths.IsWalk n D (instHAdd.hAdd k 1) u v p →     And (PolygonDissectionShortestPaths.DissectionAdj n D u (p 1))       (PolygonDissectionShortestPaths.IsWalk n D k (p 1) v fun i => p i.succ)",
+      "PolygonDissectionShortestPaths.walk_symm": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k : Nat} {u v : Fin n} {p : Fin (instHAdd.hAdd k 1) → Fin n},   PolygonDissectionShortestPaths.IsWalk n D k u v p → PolygonDissectionShortestPaths.IsWalk n D k v u fun i => p i.rev",
+      "PolygonDissectionShortestPaths.walk_prefix": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k : Nat} {u v : Fin n} {p : Fin (instHAdd.hAdd k 1) → Fin n},   PolygonDissectionShortestPaths.IsWalk n D k u v p →     ∀ (j : Fin (instHAdd.hAdd k 1)), PolygonDissectionShortestPaths.IsWalk n D j.val u (p j) fun i => p ⟨i.val, ⋯⟩",
+      "PolygonDissectionShortestPaths.walk_suffix": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k : Nat} {u v : Fin n} {p : Fin (instHAdd.hAdd k 1) → Fin n},   PolygonDissectionShortestPaths.IsWalk n D k u v p →     ∀ (j : Fin (instHAdd.hAdd k 1)),       PolygonDissectionShortestPaths.IsWalk n D (instHSub.hSub k j.val) (p j) v fun i =>         p ⟨instHAdd.hAdd j.val i.val, ⋯⟩",
+      "PolygonDissectionShortestPaths.walk_hits_separator": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))},   PolygonDissectionShortestPaths.IsDissection n D →     ∀ {x y a b : Fin n},       PolygonDissectionShortestPaths.DissectionAdj n D x y →         PolygonDissectionShortestPaths.StrictlyBetween n x y a →           PolygonDissectionShortestPaths.StrictlyBetween n y x b →             ∀ {k : Nat} {p : Fin (instHAdd.hAdd k 1) → Fin n},               PolygonDissectionShortestPaths.IsWalk n D k a b p →                 Exists fun i => And (instLTNat.lt 0 i.val) (And (instLTNat.lt i.val k) (Or (Eq (p i) x) (Eq (p i) y)))",
+      "PolygonDissectionShortestPaths.cw_boundary_walk": "∀ {n : Nat} (hn : instLENat.le 1 n) (D : Finset (Sym2 (Fin n))) (u : Fin n) (k : Nat),   Exists fun p => PolygonDissectionShortestPaths.IsWalk n D k u ⟨instHMod.hMod (instHAdd.hAdd u.val k) n, ⋯⟩ p",
+      "PolygonDissectionShortestPaths.boundary_walk_exists": "∀ {n : Nat},   instLENat.le 1 n →     ∀ (D : Finset (Sym2 (Fin n))) (u v : Fin n),       Exists fun k =>         And (instLENat.le (instHMul.hMul 2 k) n) (Exists fun p => PolygonDissectionShortestPaths.IsWalk n D k u v p)",
+      "PolygonDissectionShortestPaths.isShortestDist_unique": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k k' : Nat},   PolygonDissectionShortestPaths.IsShortestDist n D u v k →     PolygonDissectionShortestPaths.IsShortestDist n D u v k' → Eq k k'",
+      "PolygonDissectionShortestPaths.isShortestDist_symm": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k : Nat},   PolygonDissectionShortestPaths.IsShortestDist n D u v k → PolygonDissectionShortestPaths.IsShortestDist n D v u k",
+      "PolygonDissectionShortestPaths.isShortestDist_le_of_walk": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k j : Nat},   PolygonDissectionShortestPaths.IsShortestDist n D u v k →     (Exists fun p => PolygonDissectionShortestPaths.IsWalk n D j u v p) → instLENat.le k j",
+      "PolygonDissectionShortestPaths.isShortestDist_zero_iff": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n},   Iff (PolygonDissectionShortestPaths.IsShortestDist n D u v 0) (Eq u v)",
+      "PolygonDissectionShortestPaths.isShortestDist_one_of_adj": "∀ {n : Nat},   instLENat.le 2 n →     ∀ {D : Finset (Sym2 (Fin n))},       PolygonDissectionShortestPaths.IsDissection n D →         ∀ {u v : Fin n},           PolygonDissectionShortestPaths.DissectionAdj n D u v → PolygonDissectionShortestPaths.IsShortestDist n D u v 1",
+      "PolygonDissectionShortestPaths.isShortestDist_ge_two_iff": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k : Nat},   PolygonDissectionShortestPaths.IsShortestDist n D u v k →     instLENat.le 2 k → And (Ne u v) (Not (PolygonDissectionShortestPaths.DissectionAdj n D u v))",
+      "PolygonDissectionShortestPaths.walkCount_zero": "∀ {n : Nat} (D : Finset (Sym2 (Fin n))) (u : Fin n), Eq (PolygonDissectionShortestPaths.walkCount n D 0 u u) 1",
+      "PolygonDissectionShortestPaths.walkCount_one_of_adj": "∀ {n : Nat} (D : Finset (Sym2 (Fin n))) {u v : Fin n},   PolygonDissectionShortestPaths.DissectionAdj n D u v → Eq (PolygonDissectionShortestPaths.walkCount n D 1 u v) 1",
+      "PolygonDissectionShortestPaths.walkCount_symm": "∀ {n : Nat} (D : Finset (Sym2 (Fin n))) (k : Nat) (u v : Fin n),   Eq (PolygonDissectionShortestPaths.walkCount n D k u v) (PolygonDissectionShortestPaths.walkCount n D k v u)",
+      "PolygonDissectionShortestPaths.mem_nextNeighbors_iff": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k : Nat} {u v x : Fin n},   Iff (SetLike.instMembership.mem (PolygonDissectionShortestPaths.nextNeighbors n D k u v) x)     (And (PolygonDissectionShortestPaths.DissectionAdj n D u x)       (PolygonDissectionShortestPaths.IsShortestDist n D x v k))",
+      "PolygonDissectionShortestPaths.walkCount_succ_eq_sum": "∀ {n : Nat} (D : Finset (Sym2 (Fin n))) {k : Nat} {u v : Fin n},   PolygonDissectionShortestPaths.IsShortestDist n D u v (instHAdd.hAdd k 1) →     Eq (PolygonDissectionShortestPaths.walkCount n D (instHAdd.hAdd k 1) u v)       ((PolygonDissectionShortestPaths.nextNeighbors n D k u v).sum fun x =>         PolygonDissectionShortestPaths.walkCount n D k x v)",
+      "PolygonDissectionShortestPaths.rotFin_isBoundaryAdj_iff": "∀ {n : Nat} (r : Nat) (u v : Fin n),   Iff     (PolygonDissectionShortestPaths.IsBoundaryAdj n       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v))     (PolygonDissectionShortestPaths.IsBoundaryAdj n u v)",
+      "PolygonDissectionShortestPaths.rotFin_clockwiseDist": "∀ {n : Nat} (r : Nat) (u v : Fin n),   Eq     (PolygonDissectionShortestPaths.clockwiseDist n       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v))     (PolygonDissectionShortestPaths.clockwiseDist n u v)",
+      "PolygonDissectionShortestPaths.rotFin_strictlyBetween_iff": "∀ {n : Nat} (r : Nat) (u v w : Fin n),   Iff     (PolygonDissectionShortestPaths.StrictlyBetween n       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) w))     (PolygonDissectionShortestPaths.StrictlyBetween n u v w)",
+      "PolygonDissectionShortestPaths.mem_rotDissection_iff": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))) (u v : Fin n),   Iff     (SetLike.instMembership.mem (PolygonDissectionShortestPaths.rotDissection r D)       (Sym2.mk (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)         (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v)))     (SetLike.instMembership.mem D (Sym2.mk u v))",
+      "PolygonDissectionShortestPaths.rotDissection_isDissection_iff": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))),   Iff (PolygonDissectionShortestPaths.IsDissection n (PolygonDissectionShortestPaths.rotDissection r D))     (PolygonDissectionShortestPaths.IsDissection n D)",
+      "PolygonDissectionShortestPaths.rotDissection_adj_iff": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))) (u v : Fin n),   Iff     (PolygonDissectionShortestPaths.DissectionAdj n (PolygonDissectionShortestPaths.rotDissection r D)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v))     (PolygonDissectionShortestPaths.DissectionAdj n D u v)",
+      "PolygonDissectionShortestPaths.rotDissection_walk_iff": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))) {k : Nat} (u v : Fin n) (p : Fin (instHAdd.hAdd k 1) → Fin n),   Iff     (PolygonDissectionShortestPaths.IsWalk n (PolygonDissectionShortestPaths.rotDissection r D) k       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v) fun i =>       EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) (p i))     (PolygonDissectionShortestPaths.IsWalk n D k u v p)",
+      "PolygonDissectionShortestPaths.rotDissection_shortestDist_iff": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))) (u v : Fin n) (k : Nat),   Iff     (PolygonDissectionShortestPaths.IsShortestDist n (PolygonDissectionShortestPaths.rotDissection r D)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v) k)     (PolygonDissectionShortestPaths.IsShortestDist n D u v k)",
+      "PolygonDissectionShortestPaths.rotDissection_walkCount": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))) (k : Nat) (u v : Fin n),   Eq     (PolygonDissectionShortestPaths.walkCount n (PolygonDissectionShortestPaths.rotDissection r D) k       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v))     (PolygonDissectionShortestPaths.walkCount n D k u v)",
+      "PolygonDissectionShortestPaths.rotDissection_hasShortestPathCount_iff": "∀ {n : Nat} (r : Nat) (D : Finset (Sym2 (Fin n))) (u v : Fin n) (s : Nat),   Iff     (PolygonDissectionShortestPaths.HasShortestPathCount n (PolygonDissectionShortestPaths.rotDissection r D)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) u)       (EquivLike.toFunLike.coe (PolygonDissectionShortestPaths.rotPerm r) v) s)     (PolygonDissectionShortestPaths.HasShortestPathCount n D u v s)",
+      "PolygonDissectionShortestPaths.level_le": "∀ (m : Nat) (x : Fin (instHMul.hMul 2 m)), instLENat.le (PolygonDissectionShortestPaths.level m x) m",
+      "PolygonDissectionShortestPaths.level_vZero": "∀ {m : Nat} (hm : instLENat.le 1 m),   Eq (PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.vZero hm)) 0",
+      "PolygonDissectionShortestPaths.level_vAntip": "∀ {m : Nat} (hm : instLENat.le 1 m),   Eq (PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.vAntip hm)) m",
+      "PolygonDissectionShortestPaths.level_eq_zero_iff": "∀ {m : Nat} (hm : instLENat.le 1 m) (x : Fin (instHMul.hMul 2 m)),   Iff (Eq (PolygonDissectionShortestPaths.level m x) 0) (Eq x (PolygonDissectionShortestPaths.vZero hm))",
+      "PolygonDissectionShortestPaths.level_eq_m_iff": "∀ {m : Nat} (hm : instLENat.le 1 m) (x : Fin (instHMul.hMul 2 m)),   Iff (Eq (PolygonDissectionShortestPaths.level m x) m) (Eq x (PolygonDissectionShortestPaths.vAntip hm))",
+      "PolygonDissectionShortestPaths.level_arcA": "∀ {m : Nat} (i : Nat) (hi : instLENat.le i m) (hm : instLENat.le 1 m),   Eq (PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.arcA i hi hm)) i",
+      "PolygonDissectionShortestPaths.level_arcB": "∀ {m : Nat} (i : Nat) (hi : instLENat.le 1 i) (him : instLTNat.lt i m),   Eq (PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.arcB i hi him)) i",
+      "PolygonDissectionShortestPaths.level_cases": "∀ {m : Nat} (hm : instLENat.le 1 m) {i : Nat} (hi1 : instLENat.le 1 i) (him : instLTNat.lt i m)   {x : Fin (instHMul.hMul 2 m)} (hx : Eq (PolygonDissectionShortestPaths.level m x) i),   Or (Eq x (PolygonDissectionShortestPaths.arcA i ⋯ hm)) (Eq x (PolygonDissectionShortestPaths.arcB i hi1 him))",
+      "PolygonDissectionShortestPaths.arcA_ne_arcB": "∀ {m : Nat} (hm : instLENat.le 1 m) {i j : Nat} (hi : instLENat.le i m) (hj1 : instLENat.le 1 j)   (hjm : instLTNat.lt j m),   Ne (PolygonDissectionShortestPaths.arcA i hi hm) (PolygonDissectionShortestPaths.arcB j hj1 hjm)",
+      "PolygonDissectionShortestPaths.boundaryAdj_level_diff": "∀ {m : Nat},   instLENat.le 1 m →     ∀ {x y : Fin (instHMul.hMul 2 m)},       PolygonDissectionShortestPaths.IsBoundaryAdj (instHMul.hMul 2 m) x y →         And           (instLENat.le (PolygonDissectionShortestPaths.level m y)             (instHAdd.hAdd (PolygonDissectionShortestPaths.level m x) 1))           (instLENat.le (PolygonDissectionShortestPaths.level m x)             (instHAdd.hAdd (PolygonDissectionShortestPaths.level m y) 1))",
+      "PolygonDissectionShortestPaths.boundary_walk_to_zero": "∀ {m : Nat} (hm : instLENat.le 1 m) (D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))) (x : Fin (instHMul.hMul 2 m)),   Exists fun p =>     PolygonDissectionShortestPaths.IsWalk (instHMul.hMul 2 m) D (PolygonDissectionShortestPaths.level m x)       (PolygonDissectionShortestPaths.vZero hm) x p",
+      "PolygonDissectionShortestPaths.boundary_walk_to_antip": "∀ {m : Nat} (hm : instLENat.le 1 m) (D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))) (x : Fin (instHMul.hMul 2 m)),   Exists fun p =>     PolygonDissectionShortestPaths.IsWalk (instHMul.hMul 2 m) D       (instHSub.hSub m (PolygonDissectionShortestPaths.level m x)) x (PolygonDissectionShortestPaths.vAntip hm) p",
+      "PolygonDissectionShortestPaths.walk_concat": "∀ {n : Nat} {D : Finset (Sym2 (Fin n))} {k₁ k₂ : Nat} {a b c : Fin n} {p₁ : Fin (instHAdd.hAdd k₁ 1) → Fin n}   {p₂ : Fin (instHAdd.hAdd k₂ 1) → Fin n},   PolygonDissectionShortestPaths.IsWalk n D k₁ a b p₁ →     PolygonDissectionShortestPaths.IsWalk n D k₂ b c p₂ →       Exists fun p => PolygonDissectionShortestPaths.IsWalk n D (instHAdd.hAdd k₁ k₂) a c p",
+      "PolygonDissectionShortestPaths.isShortestDist_zero_m_iff_ladder": "∀ {m : Nat} (hm : instLENat.le 2 m) {D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))},   PolygonDissectionShortestPaths.IsDissection (instHMul.hMul 2 m) D →     Iff       (PolygonDissectionShortestPaths.IsShortestDist (instHMul.hMul 2 m) D (PolygonDissectionShortestPaths.vZero ⋯)         (PolygonDissectionShortestPaths.vAntip ⋯) m)       (∀ (e : Sym2 (Fin (instHMul.hMul 2 m))),         SetLike.instMembership.mem D e → PolygonDissectionShortestPaths.IsLadderEdge m ⋯ e)",
+      "PolygonDissectionShortestPaths.ladder_edges_cross_iff": "∀ {m : Nat} (hm : instLENat.le 2 m) {i j i' j' : Nat},   instLENat.le 1 i →     ∀ (him : instLTNat.lt i m) (hj1 : instLENat.le 1 j) (hjm : instLTNat.lt j m),       instLENat.le 1 i' →         ∀ (him' : instLTNat.lt i' m) (hj1' : instLENat.le 1 j') (hjm' : instLTNat.lt j' m),           Or (Eq i j) (Or (Eq (instHAdd.hAdd i 1) j) (Eq (instHAdd.hAdd j 1) i)) →             Or (Eq i' j') (Or (Eq (instHAdd.hAdd i' 1) j') (Eq (instHAdd.hAdd j' 1) i')) →               Iff                 (PolygonDissectionShortestPaths.ChordsCross (instHMul.hMul 2 m)                   (Sym2.mk (PolygonDissectionShortestPaths.arcA i ⋯ ⋯) (PolygonDissectionShortestPaths.arcB j hj1 hjm))                   (Sym2.mk (PolygonDissectionShortestPaths.arcA i' ⋯ ⋯)                     (PolygonDissectionShortestPaths.arcB j' hj1' hjm')))                 (Or (And (Eq i' (instHAdd.hAdd i 1)) (And (Eq j (instHAdd.hAdd i 1)) (Eq j' i)))                   (And (Eq i (instHAdd.hAdd i' 1)) (And (Eq j' (instHAdd.hAdd i' 1)) (Eq j i'))))",
+      "PolygonDissectionShortestPaths.buildAltLadder_isDissection": "∀ {m : Nat} (hm : instLENat.le 2 m) (dir : Bool) (rungs : Fin (instHSub.hSub m 1) → Bool),   PolygonDissectionShortestPaths.IsDissection (instHMul.hMul 2 m)     (PolygonDissectionShortestPaths.buildAltLadder m hm dir rungs)",
+      "PolygonDissectionShortestPaths.extremal_zero_m_iff_buildAltLadder": "∀ {m : Nat} (hm : instLENat.le 2 m) (D : Finset (Sym2 (Fin (instHMul.hMul 2 m)))),   Iff     (PolygonDissectionShortestPaths.IsExtremalPair m D (PolygonDissectionShortestPaths.vZero ⋯)       (PolygonDissectionShortestPaths.vAntip ⋯))     (Exists fun dir => Exists fun rungs => Eq D (PolygonDissectionShortestPaths.buildAltLadder m hm dir rungs))",
+      "PolygonDissectionShortestPaths.buildAltLadder_inj_ge_three": "∀ {m : Nat} (hm : instLENat.le 3 m) {d1 d2 : Bool} {r1 r2 : Fin (instHSub.hSub m 1) → Bool},   Eq (PolygonDissectionShortestPaths.buildAltLadder m ⋯ d1 r1)       (PolygonDissectionShortestPaths.buildAltLadder m ⋯ d2 r2) →     And (Eq d1 d2) (Eq r1 r2)"
+    },
+    "verify_axiom_queries_count": 83,
+    "trusted_definition_surface": [
+      "PolygonDissectionShortestPaths.ChordsCross (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.DissectionAdj (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.HasShortestPathCount (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsAntipodal (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsBoundaryAdj (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsDiagonal (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsDiagonalPair (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsDissection (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsExtremalDissection (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsExtremalPair (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsLadderEdge (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.IsLadderEdge._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.IsShortestDist (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsWalk (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.IsWalk._proof_1 (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.PairsCross (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.StrictlyBetween (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.arcA (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.arcA._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.arcB (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.arcB._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_10 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_12 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_14 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_16 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_18 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_4 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_6 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder._proof_8 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.buildAltLadder_inj_ge_three._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.ccwNext (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.ccwNext._proof_2 (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.ccwNext._proof_4 (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.clockwiseDist (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.cwNext (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.cwNext._proof_2 (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.cwNext_strictlyBetween._proof_2 (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.cw_boundary_walk._proof_2 (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.isShortestDist_zero_m_iff_ladder._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.ladder_edges_cross_iff._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.ladder_edges_cross_iff._proof_4 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.ladder_edges_cross_iff._proof_6 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.level (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.level_cases._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.nextNeighbors (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.rotDissection (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.rotFin (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.rotFin._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.rotPerm (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.rotPerm._proof_1 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.rotPerm._proof_3 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.rotPerm._proof_5 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.vAntip (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.vAntip._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.vZero (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.vZero._proof_2 (PolygonDissectionShortestPaths.LaddersAndCounting)",
+      "PolygonDissectionShortestPaths.walkCount (PolygonDissectionShortestPaths.Defs)",
+      "PolygonDissectionShortestPaths.walk_prefix._proof_2 (PolygonDissectionShortestPaths.SeparationAndFibonacci)",
+      "PolygonDissectionShortestPaths.walk_suffix._proof_2 (PolygonDissectionShortestPaths.SeparationAndFibonacci)"
+    ],
+    "custom_definition_count": 61,
+    "spec_comparator_checked": 24,
+    "spec_comparator_theorems_checked": 9,
+    "spec_comparator_definitions_checked": 15,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "∀ (n : ℕ), 3 ≤ n → ∀ (D : Finset (Sym2 (Fin n))), PolygonDissectionShortestPaths.IsDissection n D → ∀ (u v : Fin n), ∃ (k : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k ∧ 2 * k ≤ n ∧ ∀ (k' : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k' → k' = k",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "∀ (n : ℕ), 3 ≤ n → ∀ (D : Finset (Sym2 (Fin n))), PolygonDissectionShortestPaths.IsDissection n D → ∀ (u v : Fin n) (k : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k → PolygonDissectionShortestPaths.walkCount n D k u v ≤ Nat.fib (k + 1)",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "∀ (m : ℕ), 2 ≤ m → (∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)) (s : ℕ), PolygonDissectionShortestPaths.IsDissection (2 * m) D → PolygonDissectionShortestPaths.HasShortestPathCount (2 * m) D u v s → s ≤ Nat.fib (m + 1)) ∧ ∃ (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)), PolygonDissectionShortestPaths.IsExtremalPair m D u v",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "∀ (m : ℕ), 2 ≤ m → (∀ (D : Finset (Sym2 (Fin (2 * m + 1)))) (u v : Fin (2 * m + 1)) (s : ℕ), PolygonDissectionShortestPaths.IsDissection (2 * m + 1) D → PolygonDissectionShortestPaths.HasShortestPathCount (2 * m + 1) D u v s → s ≤ Nat.fib (m + 1)) ∧ ∃ (D : Finset (Sym2 (Fin (2 * m + 1)))) (u : Fin (2 * m + 1)) (v : Fin (2 * m + 1)), PolygonDissectionShortestPaths.IsDissection (2 * m + 1) D ∧ PolygonDissectionShortestPaths.HasShortestPathCount (2 * m + 1) D u v (Nat.fib (m + 1))",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "∀ (m : ℕ), 2 ≤ m → ∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)), PolygonDissectionShortestPaths.IsExtremalPair m D u v → PolygonDissectionShortestPaths.IsAntipodal m u v ∧ PolygonDissectionShortestPaths.IsShortestDist (2 * m) D u v m",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "∀ (m : ℕ), 2 ≤ m → ∀ (u v : Fin (2 * m)), PolygonDissectionShortestPaths.IsAntipodal m u v → Nat.card { D : Finset (Sym2 (Fin (2 * m))) // PolygonDissectionShortestPaths.IsExtremalPair m D u v } = if m = 2 then 2 else 2 ^ m",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "∀ (m : ℕ), 4 ≤ m → ∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v u' v' : Fin (2 * m)), PolygonDissectionShortestPaths.IsExtremalPair m D u v → PolygonDissectionShortestPaths.IsExtremalPair m D u' v' → u' = u ∧ v' = v ∨ u' = v ∧ v' = u",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "∀ (m : ℕ), 4 ≤ m → Nat.card { D : Finset (Sym2 (Fin (2 * m))) // PolygonDissectionShortestPaths.IsExtremalDissection m D } = m * 2 ^ m",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "Nat.card { D : Finset (Sym2 (Fin 4)) // PolygonDissectionShortestPaths.IsExtremalDissection 2 D } = 3 ∧ Nat.card { D : Finset (Sym2 (Fin 6)) // PolygonDissectionShortestPaths.IsExtremalDissection 3 D } = 21"
+    },
+    "statement_sha256": {
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "add437775b974fee0769dac7419f30a7110933f5e4c100c79d2e62602a6e1314",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "0569ce03d748557bf3c244eb8ae105e9109d02dc840a6c37495caccce09e5f46",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "75fe2794effc05c1ecd831d9f5690d1093a4e0f56b722315e9c4b94a55ba741d",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "af55936a2f8629bf2aa0056475662462bc7e4a925799e7038f1c3c5a1b6cba91",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "52ed788bdb3cc3e6f1d2538c9ae04fc12b8289e1dc0855d62944fde8dabded71",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "6d0167ff4dbe0a47642a0cc8b990bc64fa81df1cb2e1a7811243a8789eb6f3ce",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "590a1ce76a1159ab68ec904cd4c86bb1d1b08b8eefa5e5d8addb663b6c9932b4",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "4e8807608e3f7289682559a859bc092206fad8e43fb889d085f18e59e88fcde8",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "395269702a079acb3fb60c96cd952dc32b990871901364b8667ad2efaf347ff0"
+    },
+    "binders": {
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": 6,
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": 8,
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": 2,
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": 2,
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": 6,
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": 5,
+      "PolygonDissectionShortestPaths.extremal_pair_unique": 9,
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": 2,
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": 0
+    },
+    "witness_coverage": {
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "required",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "required",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "required",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "required",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "required",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "required",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "required",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "required",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "inapplicable"
+    },
+    "nonvacuity": {
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "∃ (n : ℕ) (_ : 3 ≤ n) (D : Finset (Sym2 (Fin n))) (_ : PolygonDissectionShortestPaths.IsDissection n D) (u : Fin n) (v : Fin n), True",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "∃ (n : ℕ) (_ : 3 ≤ n) (D : Finset (Sym2 (Fin n))) (_ : PolygonDissectionShortestPaths.IsDissection n D) (u : Fin n) (v : Fin n) (k : ℕ) (_ : PolygonDissectionShortestPaths.IsShortestDist n D u v k), True",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "∃ (m : ℕ) (_ : 2 ≤ m), True",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "∃ (m : ℕ) (_ : 2 ≤ m), True",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "∃ (m : ℕ) (_ : 2 ≤ m) (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u v), True",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "∃ (m : ℕ) (_ : 2 ≤ m) (u : Fin (2 * m)) (v : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsAntipodal m u v), True",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "∃ (m : ℕ) (_ : 4 ≤ m) (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)) (u' : Fin (2 * m)) (v' : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u v) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u' v'), True",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "∃ (m : ℕ) (_ : 4 ≤ m), True",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "True"
+    },
+    "witnesses": {
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_dissections_ge_four"
+      ],
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": [],
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_for_antipodal_pair"
+      ],
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_antipodal"
+      ],
+      "PolygonDissectionShortestPaths.extremal_pair_unique": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_unique"
+      ],
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_even",
+        "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_odd"
+      ],
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_even",
+        "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_odd"
+      ],
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_dist_exists_unique"
+      ],
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": [
+        "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_paths_le_fib"
+      ]
+    },
+    "surface": [
+      "PolygonDissectionShortestPaths.IsShortestDist",
+      "PolygonDissectionShortestPaths.IsWalk",
+      "PolygonDissectionShortestPaths.DissectionAdj",
+      "PolygonDissectionShortestPaths.IsBoundaryAdj",
+      "PolygonDissectionShortestPaths.IsDissection",
+      "PolygonDissectionShortestPaths.ChordsCross",
+      "PolygonDissectionShortestPaths.PairsCross",
+      "PolygonDissectionShortestPaths.StrictlyBetween",
+      "PolygonDissectionShortestPaths.IsDiagonal",
+      "PolygonDissectionShortestPaths.IsDiagonalPair",
+      "PolygonDissectionShortestPaths.walkCount",
+      "PolygonDissectionShortestPaths.IsExtremalPair",
+      "PolygonDissectionShortestPaths.HasShortestPathCount",
+      "PolygonDissectionShortestPaths.IsAntipodal",
+      "PolygonDissectionShortestPaths.IsExtremalDissection"
+    ],
+    "domain_model_surface": [
+      "PolygonDissectionShortestPaths.IsShortestDist",
+      "PolygonDissectionShortestPaths.IsWalk",
+      "PolygonDissectionShortestPaths.DissectionAdj",
+      "PolygonDissectionShortestPaths.IsBoundaryAdj",
+      "PolygonDissectionShortestPaths.IsDissection",
+      "PolygonDissectionShortestPaths.ChordsCross",
+      "PolygonDissectionShortestPaths.PairsCross",
+      "PolygonDissectionShortestPaths.StrictlyBetween",
+      "PolygonDissectionShortestPaths.IsDiagonal",
+      "PolygonDissectionShortestPaths.IsDiagonalPair",
+      "PolygonDissectionShortestPaths.walkCount",
+      "PolygonDissectionShortestPaths.IsExtremalPair",
+      "PolygonDissectionShortestPaths.HasShortestPathCount",
+      "PolygonDissectionShortestPaths.IsAntipodal",
+      "PolygonDissectionShortestPaths.IsExtremalDissection"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "junk_value_api",
+        "declaration": "PolygonDissectionShortestPaths.walkCount",
+        "details": [
+          "Nat.card"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDiagonalPair",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isDiagonalPair_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsDiagonalPair 4 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨1, PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1⟩"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.PairsCross",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.pairsCross_pos",
+        "statement": "PolygonDissectionShortestPaths.PairsCross 4 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ ⟨1, PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1⟩ ⟨3, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsExtremalDissection"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isExtremalDissection_pos",
+        "statement": "PolygonDissectionShortestPaths.IsExtremalDissection 2 ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.walkCount",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.walkCount_neg",
+        "statement": "PolygonDissectionShortestPaths.walkCount 4 ∅ 1 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.walkCount",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.walkCount_pos",
+        "statement": "PolygonDissectionShortestPaths.walkCount 4 ∅ 2 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ = 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsShortestDist",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isShortestDist_pos",
+        "statement": "PolygonDissectionShortestPaths.IsShortestDist 4 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDissection",
+          "PolygonDissectionShortestPaths.IsShortestDist"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_paths_le_fib",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (D : Finset (Sym2 (Fin n))) (_ : PolygonDissectionShortestPaths.IsDissection n D) (u : Fin n) (v : Fin n) (k : ℕ) (_ : PolygonDissectionShortestPaths.IsShortestDist n D u v k), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.StrictlyBetween",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.strictlyBetween_neg",
+        "statement": "¬PolygonDissectionShortestPaths.StrictlyBetween 4 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ ⟨3, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsExtremalPair",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_2"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isExtremalPair_pos",
+        "statement": "PolygonDissectionShortestPaths.IsExtremalPair 2 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDissection",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isDissection_pos",
+        "statement": "PolygonDissectionShortestPaths.IsDissection 4 {s(⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩, ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩)}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsExtremalPair",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isExtremalPair_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsExtremalPair 2 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1⟩ ⟨1, PolygonDissectionShortestPaths.Sanity.isAntipodal_neg._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.HasShortestPathCount",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.hasShortestPathCount_pos",
+        "statement": "PolygonDissectionShortestPaths.HasShortestPathCount 4 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ 2"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.StrictlyBetween",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos",
+        "statement": "PolygonDissectionShortestPaths.StrictlyBetween 4 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ ⟨1, PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDissection",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isDissection_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsDissection 4 {s(⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩, ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩), s(⟨1, PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1⟩, ⟨3, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1⟩)}"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsExtremalPair"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_unique",
+        "statement": "∃ (m : ℕ) (_ : 4 ≤ m) (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)) (u' : Fin (2 * m)) (v' : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u v) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u' v'), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsAntipodal"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_for_antipodal_pair",
+        "statement": "∃ (m : ℕ) (_ : 2 ≤ m) (u : Fin (2 * m)) (v : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsAntipodal m u v), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.ChordsCross",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.chordsCross_pos",
+        "statement": "PolygonDissectionShortestPaths.ChordsCross 4 s(⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩, ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩) s(⟨1, PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1⟩, ⟨3, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1⟩)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.HasShortestPathCount",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.hasShortestPathCount_neg",
+        "statement": "¬PolygonDissectionShortestPaths.HasShortestPathCount 4 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_odd",
+        "statement": "∃ (m : ℕ) (_ : 2 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsAntipodal",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isAntipodal_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsAntipodal 2 ⟨0, PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1⟩ ⟨1, PolygonDissectionShortestPaths.Sanity.isAntipodal_neg._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDiagonalPair",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isDiagonalPair_pos",
+        "statement": "PolygonDissectionShortestPaths.IsDiagonalPair 4 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsWalk",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isWalk_pos._proof_2"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isWalk_pos",
+        "statement": "PolygonDissectionShortestPaths.IsWalk 4 ∅ 2 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ fun (i : Fin 3) => ⟨↑i, ⋯⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDissection"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_shortest_dist_exists_unique",
+        "statement": "∃ (n : ℕ) (_ : 3 ≤ n) (D : Finset (Sym2 (Fin n))) (_ : PolygonDissectionShortestPaths.IsDissection n D) (_u : Fin n) (_v : Fin n), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsExtremalPair"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_extremal_pair_antipodal",
+        "statement": "∃ (m : ℕ) (_ : 2 ≤ m) (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u v), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_count_extremal_dissections_ge_four",
+        "statement": "∃ (m : ℕ) (_ : 4 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsShortestDist",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isShortestDist_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsShortestDist 4 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.ChordsCross",
+          "PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.chordsCross_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.chordsCross_neg",
+        "statement": "¬PolygonDissectionShortestPaths.ChordsCross 5 s(⟨0, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_1⟩, ⟨2, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_2⟩) s(⟨0, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_1⟩, ⟨3, PolygonDissectionShortestPaths.Sanity.chordsCross_neg._proof_1⟩)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.DissectionAdj",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.dissectionAdj_neg",
+        "statement": "¬PolygonDissectionShortestPaths.DissectionAdj 4 ∅ ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsBoundaryAdj",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos",
+        "statement": "PolygonDissectionShortestPaths.IsBoundaryAdj 4 ⟨3, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_1⟩ ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDiagonal",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isDiagonal_pos",
+        "statement": "PolygonDissectionShortestPaths.IsDiagonal 4 s(⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩, ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsWalk",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isWalk_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsWalk 4 ∅ 1 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩ fun (i : Fin 2) => if ↑i = 0 then ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ else ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsExtremalDissection"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isExtremalDissection_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsExtremalDissection 3 ∅"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsBoundaryAdj",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsBoundaryAdj 4 ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsDiagonal",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isDiagonal_neg",
+        "statement": "¬PolygonDissectionShortestPaths.IsDiagonal 4 s(⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩, ⟨1, PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos._proof_1⟩)"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.IsAntipodal",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_2"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos",
+        "statement": "PolygonDissectionShortestPaths.IsAntipodal 2 ⟨0, PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_1⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isAntipodal_pos._proof_2⟩"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PolygonDissectionShortestPaths.PairsCross",
+          "PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_1",
+          "PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_3"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.pairsCross_neg",
+        "statement": "¬PolygonDissectionShortestPaths.PairsCross 5 ⟨0, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_1⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_2⟩ ⟨4, PolygonDissectionShortestPaths.Sanity.pairsCross_neg._proof_3⟩"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "PolygonDissectionShortestPaths.Sanity.nonvac_max_shortest_paths_even",
+        "statement": "∃ (m : ℕ) (_ : 2 ≤ m), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PolygonDissectionShortestPaths.DissectionAdj",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2",
+          "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1"
+        ],
+        "name": "PolygonDissectionShortestPaths.Sanity.dissectionAdj_pos",
+        "statement": "PolygonDissectionShortestPaths.DissectionAdj 4 {s(⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩, ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩)} ⟨0, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos._proof_2⟩ ⟨2, PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg._proof_1⟩"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "PolygonDissectionShortestPaths.Sanity.chordsCross_pos",
+        "PolygonDissectionShortestPaths.Sanity.dissectionAdj_pos",
+        "PolygonDissectionShortestPaths.Sanity.hasShortestPathCount_pos",
+        "PolygonDissectionShortestPaths.Sanity.isAntipodal_pos",
+        "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_pos",
+        "PolygonDissectionShortestPaths.Sanity.isDiagonalPair_pos",
+        "PolygonDissectionShortestPaths.Sanity.isDiagonal_pos",
+        "PolygonDissectionShortestPaths.Sanity.isDissection_pos",
+        "PolygonDissectionShortestPaths.Sanity.isExtremalDissection_pos",
+        "PolygonDissectionShortestPaths.Sanity.isExtremalPair_pos",
+        "PolygonDissectionShortestPaths.Sanity.isShortestDist_pos",
+        "PolygonDissectionShortestPaths.Sanity.isWalk_pos",
+        "PolygonDissectionShortestPaths.Sanity.pairsCross_pos",
+        "PolygonDissectionShortestPaths.Sanity.strictlyBetween_pos",
+        "PolygonDissectionShortestPaths.Sanity.walkCount_pos"
+      ],
+      "negative": [
+        "PolygonDissectionShortestPaths.Sanity.chordsCross_neg",
+        "PolygonDissectionShortestPaths.Sanity.dissectionAdj_neg",
+        "PolygonDissectionShortestPaths.Sanity.hasShortestPathCount_neg",
+        "PolygonDissectionShortestPaths.Sanity.isAntipodal_neg",
+        "PolygonDissectionShortestPaths.Sanity.isBoundaryAdj_neg",
+        "PolygonDissectionShortestPaths.Sanity.isDiagonalPair_neg",
+        "PolygonDissectionShortestPaths.Sanity.isDiagonal_neg",
+        "PolygonDissectionShortestPaths.Sanity.isDissection_neg",
+        "PolygonDissectionShortestPaths.Sanity.isExtremalDissection_neg",
+        "PolygonDissectionShortestPaths.Sanity.isExtremalPair_neg",
+        "PolygonDissectionShortestPaths.Sanity.isShortestDist_neg",
+        "PolygonDissectionShortestPaths.Sanity.isWalk_neg",
+        "PolygonDissectionShortestPaths.Sanity.pairsCross_neg",
+        "PolygonDissectionShortestPaths.Sanity.strictlyBetween_neg",
+        "PolygonDissectionShortestPaths.Sanity.walkCount_neg"
+      ]
+    }
+  }
+}

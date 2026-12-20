@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PolygonDissectionShortestPaths.shortest_dist_exists_unique",
+    "PolygonDissectionShortestPaths.shortest_paths_le_fib",
+    "PolygonDissectionShortestPaths.max_shortest_paths_even",
+    "PolygonDissectionShortestPaths.max_shortest_paths_odd",
+    "PolygonDissectionShortestPaths.extremal_pair_antipodal",
+    "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+    "PolygonDissectionShortestPaths.extremal_pair_unique",
+    "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+    "PolygonDissectionShortestPaths.count_extremal_dissections_small"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

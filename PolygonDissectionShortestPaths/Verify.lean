@@ -1,0 +1,264 @@
+module
+
+public import PolygonDissectionShortestPaths
+
+/-!
+# Axiom and Type Verification (`PolygonDissectionShortestPaths`)
+
+Explicitly checks the type and axiom footprint of the 83 listed public theorems and lemmas in
+`PolygonDissectionShortestPaths` (all 9 compared theorems in `Challenge.lean` / `Solution.lean`
+together with 74 explicitly listed supporting lemmas across the library; auto-generated equation
+lemmas and `Sanity.lean` tests are not listed here).
+-/
+
+-- Compared Theorems (9 statements: 8 core + 1 auxiliary)
+#check @PolygonDissectionShortestPaths.shortest_dist_exists_unique
+#print axioms PolygonDissectionShortestPaths.shortest_dist_exists_unique
+
+#check @PolygonDissectionShortestPaths.shortest_paths_le_fib
+#print axioms PolygonDissectionShortestPaths.shortest_paths_le_fib
+
+#check @PolygonDissectionShortestPaths.max_shortest_paths_even
+#print axioms PolygonDissectionShortestPaths.max_shortest_paths_even
+
+#check @PolygonDissectionShortestPaths.max_shortest_paths_odd
+#print axioms PolygonDissectionShortestPaths.max_shortest_paths_odd
+
+#check @PolygonDissectionShortestPaths.extremal_pair_antipodal
+#print axioms PolygonDissectionShortestPaths.extremal_pair_antipodal
+
+#check @PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair
+#print axioms PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair
+
+#check @PolygonDissectionShortestPaths.extremal_pair_unique
+#print axioms PolygonDissectionShortestPaths.extremal_pair_unique
+
+#check @PolygonDissectionShortestPaths.count_extremal_dissections_ge_four
+#print axioms PolygonDissectionShortestPaths.count_extremal_dissections_ge_four
+
+#check @PolygonDissectionShortestPaths.count_extremal_dissections_small
+#print axioms PolygonDissectionShortestPaths.count_extremal_dissections_small
+
+-- Public supporting lemmas in SeparationAndFibonacci
+#check @PolygonDissectionShortestPaths.clockwiseDist_lt
+#print axioms PolygonDissectionShortestPaths.clockwiseDist_lt
+
+#check @PolygonDissectionShortestPaths.clockwiseDist_eq_zero_iff
+#print axioms PolygonDissectionShortestPaths.clockwiseDist_eq_zero_iff
+
+#check @PolygonDissectionShortestPaths.clockwiseDist_pos_of_ne
+#print axioms PolygonDissectionShortestPaths.clockwiseDist_pos_of_ne
+
+#check @PolygonDissectionShortestPaths.clockwiseDist_add_symm
+#print axioms PolygonDissectionShortestPaths.clockwiseDist_add_symm
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_iff_clockwiseDist
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_iff_clockwiseDist
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_irrefl_left
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_irrefl_left
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_irrefl_right
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_irrefl_right
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_ne
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_ne
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_asymm
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_asymm
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_trichotomy
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_trichotomy
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_rot_left
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_rot_left
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_trans_right
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_trans_right
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_trans_left
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_trans_left
+
+#check @PolygonDissectionShortestPaths.strictlyBetween_of_clockwiseDist_between
+#print axioms PolygonDissectionShortestPaths.strictlyBetween_of_clockwiseDist_between
+
+#check @PolygonDissectionShortestPaths.isBoundaryAdj_symm
+#print axioms PolygonDissectionShortestPaths.isBoundaryAdj_symm
+
+#check @PolygonDissectionShortestPaths.isBoundaryAdj_irrefl
+#print axioms PolygonDissectionShortestPaths.isBoundaryAdj_irrefl
+
+#check @PolygonDissectionShortestPaths.dissectionAdj_symm
+#print axioms PolygonDissectionShortestPaths.dissectionAdj_symm
+
+#check @PolygonDissectionShortestPaths.dissectionAdj_ne
+#print axioms PolygonDissectionShortestPaths.dissectionAdj_ne
+
+#check @PolygonDissectionShortestPaths.not_strictlyBetween_of_boundaryAdj
+#print axioms PolygonDissectionShortestPaths.not_strictlyBetween_of_boundaryAdj
+
+#check @PolygonDissectionShortestPaths.no_boundaryAdj_across
+#print axioms PolygonDissectionShortestPaths.no_boundaryAdj_across
+
+#check @PolygonDissectionShortestPaths.no_edge_across_adj
+#print axioms PolygonDissectionShortestPaths.no_edge_across_adj
+
+#check @PolygonDissectionShortestPaths.isBoundaryAdj_cwNext
+#print axioms PolygonDissectionShortestPaths.isBoundaryAdj_cwNext
+
+#check @PolygonDissectionShortestPaths.isBoundaryAdj_ccwNext
+#print axioms PolygonDissectionShortestPaths.isBoundaryAdj_ccwNext
+
+#check @PolygonDissectionShortestPaths.cwNext_strictlyBetween
+#print axioms PolygonDissectionShortestPaths.cwNext_strictlyBetween
+
+#check @PolygonDissectionShortestPaths.ccwNext_strictlyBetween
+#print axioms PolygonDissectionShortestPaths.ccwNext_strictlyBetween
+
+#check @PolygonDissectionShortestPaths.walk_refl
+#print axioms PolygonDissectionShortestPaths.walk_refl
+
+#check @PolygonDissectionShortestPaths.walk_single
+#print axioms PolygonDissectionShortestPaths.walk_single
+
+#check @PolygonDissectionShortestPaths.walk_cons
+#print axioms PolygonDissectionShortestPaths.walk_cons
+
+#check @PolygonDissectionShortestPaths.walk_tail
+#print axioms PolygonDissectionShortestPaths.walk_tail
+
+#check @PolygonDissectionShortestPaths.walk_symm
+#print axioms PolygonDissectionShortestPaths.walk_symm
+
+#check @PolygonDissectionShortestPaths.walk_prefix
+#print axioms PolygonDissectionShortestPaths.walk_prefix
+
+#check @PolygonDissectionShortestPaths.walk_suffix
+#print axioms PolygonDissectionShortestPaths.walk_suffix
+
+#check @PolygonDissectionShortestPaths.walk_hits_separator
+#print axioms PolygonDissectionShortestPaths.walk_hits_separator
+
+#check @PolygonDissectionShortestPaths.cw_boundary_walk
+#print axioms PolygonDissectionShortestPaths.cw_boundary_walk
+
+#check @PolygonDissectionShortestPaths.boundary_walk_exists
+#print axioms PolygonDissectionShortestPaths.boundary_walk_exists
+
+#check @PolygonDissectionShortestPaths.isShortestDist_unique
+#print axioms PolygonDissectionShortestPaths.isShortestDist_unique
+
+#check @PolygonDissectionShortestPaths.isShortestDist_symm
+#print axioms PolygonDissectionShortestPaths.isShortestDist_symm
+
+#check @PolygonDissectionShortestPaths.isShortestDist_le_of_walk
+#print axioms PolygonDissectionShortestPaths.isShortestDist_le_of_walk
+
+#check @PolygonDissectionShortestPaths.isShortestDist_zero_iff
+#print axioms PolygonDissectionShortestPaths.isShortestDist_zero_iff
+
+#check @PolygonDissectionShortestPaths.isShortestDist_one_of_adj
+#print axioms PolygonDissectionShortestPaths.isShortestDist_one_of_adj
+
+#check @PolygonDissectionShortestPaths.isShortestDist_ge_two_iff
+#print axioms PolygonDissectionShortestPaths.isShortestDist_ge_two_iff
+
+#check @PolygonDissectionShortestPaths.walkCount_zero
+#print axioms PolygonDissectionShortestPaths.walkCount_zero
+
+#check @PolygonDissectionShortestPaths.walkCount_one_of_adj
+#print axioms PolygonDissectionShortestPaths.walkCount_one_of_adj
+
+#check @PolygonDissectionShortestPaths.walkCount_symm
+#print axioms PolygonDissectionShortestPaths.walkCount_symm
+
+#check @PolygonDissectionShortestPaths.mem_nextNeighbors_iff
+#print axioms PolygonDissectionShortestPaths.mem_nextNeighbors_iff
+
+#check @PolygonDissectionShortestPaths.walkCount_succ_eq_sum
+#print axioms PolygonDissectionShortestPaths.walkCount_succ_eq_sum
+
+-- Public supporting lemmas in LaddersAndCounting
+#check @PolygonDissectionShortestPaths.rotFin_isBoundaryAdj_iff
+#print axioms PolygonDissectionShortestPaths.rotFin_isBoundaryAdj_iff
+
+#check @PolygonDissectionShortestPaths.rotFin_clockwiseDist
+#print axioms PolygonDissectionShortestPaths.rotFin_clockwiseDist
+
+#check @PolygonDissectionShortestPaths.rotFin_strictlyBetween_iff
+#print axioms PolygonDissectionShortestPaths.rotFin_strictlyBetween_iff
+
+#check @PolygonDissectionShortestPaths.mem_rotDissection_iff
+#print axioms PolygonDissectionShortestPaths.mem_rotDissection_iff
+
+#check @PolygonDissectionShortestPaths.rotDissection_isDissection_iff
+#print axioms PolygonDissectionShortestPaths.rotDissection_isDissection_iff
+
+#check @PolygonDissectionShortestPaths.rotDissection_adj_iff
+#print axioms PolygonDissectionShortestPaths.rotDissection_adj_iff
+
+#check @PolygonDissectionShortestPaths.rotDissection_walk_iff
+#print axioms PolygonDissectionShortestPaths.rotDissection_walk_iff
+
+#check @PolygonDissectionShortestPaths.rotDissection_shortestDist_iff
+#print axioms PolygonDissectionShortestPaths.rotDissection_shortestDist_iff
+
+#check @PolygonDissectionShortestPaths.rotDissection_walkCount
+#print axioms PolygonDissectionShortestPaths.rotDissection_walkCount
+
+#check @PolygonDissectionShortestPaths.rotDissection_hasShortestPathCount_iff
+#print axioms PolygonDissectionShortestPaths.rotDissection_hasShortestPathCount_iff
+
+#check @PolygonDissectionShortestPaths.level_le
+#print axioms PolygonDissectionShortestPaths.level_le
+
+#check @PolygonDissectionShortestPaths.level_vZero
+#print axioms PolygonDissectionShortestPaths.level_vZero
+
+#check @PolygonDissectionShortestPaths.level_vAntip
+#print axioms PolygonDissectionShortestPaths.level_vAntip
+
+#check @PolygonDissectionShortestPaths.level_eq_zero_iff
+#print axioms PolygonDissectionShortestPaths.level_eq_zero_iff
+
+#check @PolygonDissectionShortestPaths.level_eq_m_iff
+#print axioms PolygonDissectionShortestPaths.level_eq_m_iff
+
+#check @PolygonDissectionShortestPaths.level_arcA
+#print axioms PolygonDissectionShortestPaths.level_arcA
+
+#check @PolygonDissectionShortestPaths.level_arcB
+#print axioms PolygonDissectionShortestPaths.level_arcB
+
+#check @PolygonDissectionShortestPaths.level_cases
+#print axioms PolygonDissectionShortestPaths.level_cases
+
+#check @PolygonDissectionShortestPaths.arcA_ne_arcB
+#print axioms PolygonDissectionShortestPaths.arcA_ne_arcB
+
+#check @PolygonDissectionShortestPaths.boundaryAdj_level_diff
+#print axioms PolygonDissectionShortestPaths.boundaryAdj_level_diff
+
+#check @PolygonDissectionShortestPaths.boundary_walk_to_zero
+#print axioms PolygonDissectionShortestPaths.boundary_walk_to_zero
+
+#check @PolygonDissectionShortestPaths.boundary_walk_to_antip
+#print axioms PolygonDissectionShortestPaths.boundary_walk_to_antip
+
+#check @PolygonDissectionShortestPaths.walk_concat
+#print axioms PolygonDissectionShortestPaths.walk_concat
+
+#check @PolygonDissectionShortestPaths.isShortestDist_zero_m_iff_ladder
+#print axioms PolygonDissectionShortestPaths.isShortestDist_zero_m_iff_ladder
+
+#check @PolygonDissectionShortestPaths.ladder_edges_cross_iff
+#print axioms PolygonDissectionShortestPaths.ladder_edges_cross_iff
+
+#check @PolygonDissectionShortestPaths.buildAltLadder_isDissection
+#print axioms PolygonDissectionShortestPaths.buildAltLadder_isDissection
+
+#check @PolygonDissectionShortestPaths.extremal_zero_m_iff_buildAltLadder
+#print axioms PolygonDissectionShortestPaths.extremal_zero_m_iff_buildAltLadder
+
+#check @PolygonDissectionShortestPaths.buildAltLadder_inj_ge_three
+#print axioms PolygonDissectionShortestPaths.buildAltLadder_inj_ge_three

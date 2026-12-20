@@ -1,0 +1,415 @@
+PolygonDissectionShortestPaths.shortest_dist_exists_unique : ∀ (n : ℕ),
+  3 ≤ n →
+    ∀ (D : Finset (Sym2 (Fin n))),
+      PolygonDissectionShortestPaths.IsDissection n D →
+        ∀ (u v : Fin n),
+          ∃ k,
+            PolygonDissectionShortestPaths.IsShortestDist n D u v k ∧
+              2 * k ≤ n ∧ ∀ (k' : ℕ), PolygonDissectionShortestPaths.IsShortestDist n D u v k' → k' = k
+'PolygonDissectionShortestPaths.shortest_dist_exists_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolygonDissectionShortestPaths.shortest_paths_le_fib : ∀ (n : ℕ),
+  3 ≤ n →
+    ∀ (D : Finset (Sym2 (Fin n))),
+      PolygonDissectionShortestPaths.IsDissection n D →
+        ∀ (u v : Fin n) (k : ℕ),
+          PolygonDissectionShortestPaths.IsShortestDist n D u v k →
+            PolygonDissectionShortestPaths.walkCount n D k u v ≤ Nat.fib (k + 1)
+'PolygonDissectionShortestPaths.shortest_paths_le_fib' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolygonDissectionShortestPaths.max_shortest_paths_even : ∀ (m : ℕ),
+  2 ≤ m →
+    (∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)) (s : ℕ),
+        PolygonDissectionShortestPaths.IsDissection (2 * m) D →
+          PolygonDissectionShortestPaths.HasShortestPathCount (2 * m) D u v s → s ≤ Nat.fib (m + 1)) ∧
+      ∃ D u v, PolygonDissectionShortestPaths.IsExtremalPair m D u v
+'PolygonDissectionShortestPaths.max_shortest_paths_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolygonDissectionShortestPaths.max_shortest_paths_odd : ∀ (m : ℕ),
+  2 ≤ m →
+    (∀ (D : Finset (Sym2 (Fin (2 * m + 1)))) (u v : Fin (2 * m + 1)) (s : ℕ),
+        PolygonDissectionShortestPaths.IsDissection (2 * m + 1) D →
+          PolygonDissectionShortestPaths.HasShortestPathCount (2 * m + 1) D u v s → s ≤ Nat.fib (m + 1)) ∧
+      ∃ D u v,
+        PolygonDissectionShortestPaths.IsDissection (2 * m + 1) D ∧
+          PolygonDissectionShortestPaths.HasShortestPathCount (2 * m + 1) D u v (Nat.fib (m + 1))
+'PolygonDissectionShortestPaths.max_shortest_paths_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolygonDissectionShortestPaths.extremal_pair_antipodal : ∀ (m : ℕ),
+  2 ≤ m →
+    ∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v : Fin (2 * m)),
+      PolygonDissectionShortestPaths.IsExtremalPair m D u v →
+        PolygonDissectionShortestPaths.IsAntipodal m u v ∧ PolygonDissectionShortestPaths.IsShortestDist (2 * m) D u v m
+'PolygonDissectionShortestPaths.extremal_pair_antipodal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair : ∀ (m : ℕ),
+  2 ≤ m →
+    ∀ (u v : Fin (2 * m)),
+      PolygonDissectionShortestPaths.IsAntipodal m u v →
+        Nat.card { D // PolygonDissectionShortestPaths.IsExtremalPair m D u v } = if m = 2 then 2 else 2 ^ m
+'PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PolygonDissectionShortestPaths.extremal_pair_unique : ∀ (m : ℕ),
+  4 ≤ m →
+    ∀ (D : Finset (Sym2 (Fin (2 * m)))) (u v u' v' : Fin (2 * m)),
+      PolygonDissectionShortestPaths.IsExtremalPair m D u v →
+        PolygonDissectionShortestPaths.IsExtremalPair m D u' v' → u' = u ∧ v' = v ∨ u' = v ∧ v' = u
+'PolygonDissectionShortestPaths.extremal_pair_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+PolygonDissectionShortestPaths.count_extremal_dissections_ge_four : ∀ (m : ℕ),
+  4 ≤ m → Nat.card { D // PolygonDissectionShortestPaths.IsExtremalDissection m D } = m * 2 ^ m
+'PolygonDissectionShortestPaths.count_extremal_dissections_ge_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PolygonDissectionShortestPaths.count_extremal_dissections_small : Nat.card
+      { D // PolygonDissectionShortestPaths.IsExtremalDissection 2 D } =
+    3 ∧
+  Nat.card { D // PolygonDissectionShortestPaths.IsExtremalDissection 3 D } = 21
+'PolygonDissectionShortestPaths.count_extremal_dissections_small' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PolygonDissectionShortestPaths.clockwiseDist_lt : ∀ (n : ℕ) (u v : Fin n),
+  PolygonDissectionShortestPaths.clockwiseDist n u v < n
+'PolygonDissectionShortestPaths.clockwiseDist_lt' depends on axioms: [propext, Quot.sound]
+PolygonDissectionShortestPaths.clockwiseDist_eq_zero_iff : ∀ (n : ℕ) (u v : Fin n),
+  PolygonDissectionShortestPaths.clockwiseDist n u v = 0 ↔ u = v
+'PolygonDissectionShortestPaths.clockwiseDist_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.clockwiseDist_pos_of_ne : ∀ {n : ℕ} {u v : Fin n},
+  u ≠ v → 0 < PolygonDissectionShortestPaths.clockwiseDist n u v
+'PolygonDissectionShortestPaths.clockwiseDist_pos_of_ne' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.clockwiseDist_add_symm : ∀ {n : ℕ} {u v : Fin n},
+  u ≠ v → PolygonDissectionShortestPaths.clockwiseDist n u v + PolygonDissectionShortestPaths.clockwiseDist n v u = n
+'PolygonDissectionShortestPaths.clockwiseDist_add_symm' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_iff_clockwiseDist : ∀ {n : ℕ} (u v w : Fin n),
+  PolygonDissectionShortestPaths.StrictlyBetween n u v w ↔
+    0 < PolygonDissectionShortestPaths.clockwiseDist n u w ∧
+      PolygonDissectionShortestPaths.clockwiseDist n u w < PolygonDissectionShortestPaths.clockwiseDist n u v
+'PolygonDissectionShortestPaths.strictlyBetween_iff_clockwiseDist' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_irrefl_left : ∀ {n : ℕ} (u v : Fin n),
+  ¬PolygonDissectionShortestPaths.StrictlyBetween n u v u
+'PolygonDissectionShortestPaths.strictlyBetween_irrefl_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_irrefl_right : ∀ {n : ℕ} (u v : Fin n),
+  ¬PolygonDissectionShortestPaths.StrictlyBetween n u v v
+'PolygonDissectionShortestPaths.strictlyBetween_irrefl_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_ne : ∀ {n : ℕ} {u v w : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n u v w → w ≠ u ∧ w ≠ v
+'PolygonDissectionShortestPaths.strictlyBetween_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_asymm : ∀ {n : ℕ} {u v w : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n u v w →
+    PolygonDissectionShortestPaths.StrictlyBetween n v u w → False
+'PolygonDissectionShortestPaths.strictlyBetween_asymm' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_trichotomy : ∀ {n : ℕ} {u v w : Fin n},
+  u ≠ v →
+    w ≠ u →
+      w ≠ v →
+        PolygonDissectionShortestPaths.StrictlyBetween n u v w ∨ PolygonDissectionShortestPaths.StrictlyBetween n v u w
+'PolygonDissectionShortestPaths.strictlyBetween_trichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_rot_left : ∀ {n : ℕ} {a b c d : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n a b c →
+    PolygonDissectionShortestPaths.StrictlyBetween n b a d →
+      PolygonDissectionShortestPaths.StrictlyBetween n c d b ∧ PolygonDissectionShortestPaths.StrictlyBetween n d c a
+'PolygonDissectionShortestPaths.strictlyBetween_rot_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_trans_right : ∀ {n : ℕ} {u v w z : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n u v w →
+    PolygonDissectionShortestPaths.StrictlyBetween n w v z →
+      PolygonDissectionShortestPaths.StrictlyBetween n u v z ∧ PolygonDissectionShortestPaths.StrictlyBetween n u z w
+'PolygonDissectionShortestPaths.strictlyBetween_trans_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_trans_left : ∀ {n : ℕ} {u v w z : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n u v w →
+    PolygonDissectionShortestPaths.StrictlyBetween n u w z →
+      PolygonDissectionShortestPaths.StrictlyBetween n u v z ∧ PolygonDissectionShortestPaths.StrictlyBetween n z v w
+'PolygonDissectionShortestPaths.strictlyBetween_trans_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.strictlyBetween_of_clockwiseDist_between : ∀ {n : ℕ} {u v w z : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n u v w →
+    PolygonDissectionShortestPaths.StrictlyBetween n u v z →
+      PolygonDissectionShortestPaths.clockwiseDist n u z < PolygonDissectionShortestPaths.clockwiseDist n u w →
+        PolygonDissectionShortestPaths.StrictlyBetween n u w z ∧ PolygonDissectionShortestPaths.StrictlyBetween n z v w
+'PolygonDissectionShortestPaths.strictlyBetween_of_clockwiseDist_between' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@PolygonDissectionShortestPaths.isBoundaryAdj_symm : ∀ {n : ℕ} {u v : Fin n},
+  PolygonDissectionShortestPaths.IsBoundaryAdj n u v → PolygonDissectionShortestPaths.IsBoundaryAdj n v u
+'PolygonDissectionShortestPaths.isBoundaryAdj_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isBoundaryAdj_irrefl : ∀ {n : ℕ},
+  2 ≤ n → ∀ (u : Fin n), ¬PolygonDissectionShortestPaths.IsBoundaryAdj n u u
+'PolygonDissectionShortestPaths.isBoundaryAdj_irrefl' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.dissectionAdj_symm : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n},
+  PolygonDissectionShortestPaths.DissectionAdj n D u v → PolygonDissectionShortestPaths.DissectionAdj n D v u
+'PolygonDissectionShortestPaths.dissectionAdj_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.dissectionAdj_ne : ∀ {n : ℕ},
+  2 ≤ n →
+    ∀ {D : Finset (Sym2 (Fin n))},
+      PolygonDissectionShortestPaths.IsDissection n D →
+        ∀ {u v : Fin n}, PolygonDissectionShortestPaths.DissectionAdj n D u v → u ≠ v
+'PolygonDissectionShortestPaths.dissectionAdj_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.not_strictlyBetween_of_boundaryAdj : ∀ {n : ℕ} {x y a b : Fin n},
+  PolygonDissectionShortestPaths.IsBoundaryAdj n x y →
+    PolygonDissectionShortestPaths.StrictlyBetween n x y a →
+      PolygonDissectionShortestPaths.StrictlyBetween n y x b → False
+'PolygonDissectionShortestPaths.not_strictlyBetween_of_boundaryAdj' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.no_boundaryAdj_across : ∀ {n : ℕ} {x y a b : Fin n},
+  PolygonDissectionShortestPaths.StrictlyBetween n x y a →
+    PolygonDissectionShortestPaths.StrictlyBetween n y x b → ¬PolygonDissectionShortestPaths.IsBoundaryAdj n a b
+'PolygonDissectionShortestPaths.no_boundaryAdj_across' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.no_edge_across_adj : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))},
+  PolygonDissectionShortestPaths.IsDissection n D →
+    ∀ {x y a b : Fin n},
+      PolygonDissectionShortestPaths.DissectionAdj n D x y →
+        PolygonDissectionShortestPaths.StrictlyBetween n x y a →
+          PolygonDissectionShortestPaths.StrictlyBetween n y x b → ¬PolygonDissectionShortestPaths.DissectionAdj n D a b
+'PolygonDissectionShortestPaths.no_edge_across_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isBoundaryAdj_cwNext : ∀ {n : ℕ} (hn : 1 ≤ n) (u : Fin n),
+  PolygonDissectionShortestPaths.IsBoundaryAdj n u (PolygonDissectionShortestPaths.cwNext hn u)
+'PolygonDissectionShortestPaths.isBoundaryAdj_cwNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isBoundaryAdj_ccwNext : ∀ {n : ℕ} (hn : 1 ≤ n) (u : Fin n),
+  PolygonDissectionShortestPaths.IsBoundaryAdj n u (PolygonDissectionShortestPaths.ccwNext hn u)
+'PolygonDissectionShortestPaths.isBoundaryAdj_ccwNext' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.cwNext_strictlyBetween : ∀ {n : ℕ} (hn : 3 ≤ n) {u v : Fin n},
+  u ≠ v →
+    ¬PolygonDissectionShortestPaths.IsBoundaryAdj n u v →
+      PolygonDissectionShortestPaths.StrictlyBetween n u v (PolygonDissectionShortestPaths.cwNext ⋯ u)
+'PolygonDissectionShortestPaths.cwNext_strictlyBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.ccwNext_strictlyBetween : ∀ {n : ℕ} (hn : 3 ≤ n) {u v : Fin n},
+  u ≠ v →
+    ¬PolygonDissectionShortestPaths.IsBoundaryAdj n u v →
+      PolygonDissectionShortestPaths.StrictlyBetween n v u (PolygonDissectionShortestPaths.ccwNext ⋯ u)
+'PolygonDissectionShortestPaths.ccwNext_strictlyBetween' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_refl : ∀ {n : ℕ} (D : Finset (Sym2 (Fin n))) (u : Fin n),
+  PolygonDissectionShortestPaths.IsWalk n D 0 u u fun x => u
+'PolygonDissectionShortestPaths.walk_refl' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_single : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n},
+  PolygonDissectionShortestPaths.DissectionAdj n D u v →
+    PolygonDissectionShortestPaths.IsWalk n D 1 u v fun i => if i = 0 then u else v
+'PolygonDissectionShortestPaths.walk_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_cons : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k : ℕ} {u w v : Fin n},
+  PolygonDissectionShortestPaths.DissectionAdj n D u w →
+    ∀ {q : Fin (k + 1) → Fin n},
+      PolygonDissectionShortestPaths.IsWalk n D k w v q →
+        PolygonDissectionShortestPaths.IsWalk n D (k + 1) u v (Fin.cons u q)
+'PolygonDissectionShortestPaths.walk_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_tail : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k : ℕ} {u v : Fin n}
+  {p : Fin (k + 2) → Fin n},
+  PolygonDissectionShortestPaths.IsWalk n D (k + 1) u v p →
+    PolygonDissectionShortestPaths.DissectionAdj n D u (p 1) ∧
+      PolygonDissectionShortestPaths.IsWalk n D k (p 1) v fun i => p i.succ
+'PolygonDissectionShortestPaths.walk_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_symm : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k : ℕ} {u v : Fin n}
+  {p : Fin (k + 1) → Fin n},
+  PolygonDissectionShortestPaths.IsWalk n D k u v p → PolygonDissectionShortestPaths.IsWalk n D k v u fun i => p i.rev
+'PolygonDissectionShortestPaths.walk_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_prefix : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k : ℕ} {u v : Fin n}
+  {p : Fin (k + 1) → Fin n},
+  PolygonDissectionShortestPaths.IsWalk n D k u v p →
+    ∀ (j : Fin (k + 1)), PolygonDissectionShortestPaths.IsWalk n D (↑j) u (p j) fun i => p ⟨↑i, ⋯⟩
+'PolygonDissectionShortestPaths.walk_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_suffix : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k : ℕ} {u v : Fin n}
+  {p : Fin (k + 1) → Fin n},
+  PolygonDissectionShortestPaths.IsWalk n D k u v p →
+    ∀ (j : Fin (k + 1)), PolygonDissectionShortestPaths.IsWalk n D (k - ↑j) (p j) v fun i => p ⟨↑j + ↑i, ⋯⟩
+'PolygonDissectionShortestPaths.walk_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_hits_separator : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))},
+  PolygonDissectionShortestPaths.IsDissection n D →
+    ∀ {x y a b : Fin n},
+      PolygonDissectionShortestPaths.DissectionAdj n D x y →
+        PolygonDissectionShortestPaths.StrictlyBetween n x y a →
+          PolygonDissectionShortestPaths.StrictlyBetween n y x b →
+            ∀ {k : ℕ} {p : Fin (k + 1) → Fin n},
+              PolygonDissectionShortestPaths.IsWalk n D k a b p → ∃ i, 0 < ↑i ∧ ↑i < k ∧ (p i = x ∨ p i = y)
+'PolygonDissectionShortestPaths.walk_hits_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.cw_boundary_walk : ∀ {n : ℕ} (hn : 1 ≤ n) (D : Finset (Sym2 (Fin n))) (u : Fin n)
+  (k : ℕ), ∃ p, PolygonDissectionShortestPaths.IsWalk n D k u ⟨(↑u + k) % n, ⋯⟩ p
+'PolygonDissectionShortestPaths.cw_boundary_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.boundary_walk_exists : ∀ {n : ℕ},
+  1 ≤ n →
+    ∀ (D : Finset (Sym2 (Fin n))) (u v : Fin n), ∃ k, 2 * k ≤ n ∧ ∃ p, PolygonDissectionShortestPaths.IsWalk n D k u v p
+'PolygonDissectionShortestPaths.boundary_walk_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_unique : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k k' : ℕ},
+  PolygonDissectionShortestPaths.IsShortestDist n D u v k →
+    PolygonDissectionShortestPaths.IsShortestDist n D u v k' → k = k'
+'PolygonDissectionShortestPaths.isShortestDist_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_symm : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k : ℕ},
+  PolygonDissectionShortestPaths.IsShortestDist n D u v k → PolygonDissectionShortestPaths.IsShortestDist n D v u k
+'PolygonDissectionShortestPaths.isShortestDist_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_le_of_walk : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n}
+  {k j : ℕ},
+  PolygonDissectionShortestPaths.IsShortestDist n D u v k →
+    (∃ p, PolygonDissectionShortestPaths.IsWalk n D j u v p) → k ≤ j
+'PolygonDissectionShortestPaths.isShortestDist_le_of_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_zero_iff : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n},
+  PolygonDissectionShortestPaths.IsShortestDist n D u v 0 ↔ u = v
+'PolygonDissectionShortestPaths.isShortestDist_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_one_of_adj : ∀ {n : ℕ},
+  2 ≤ n →
+    ∀ {D : Finset (Sym2 (Fin n))},
+      PolygonDissectionShortestPaths.IsDissection n D →
+        ∀ {u v : Fin n},
+          PolygonDissectionShortestPaths.DissectionAdj n D u v → PolygonDissectionShortestPaths.IsShortestDist n D u v 1
+'PolygonDissectionShortestPaths.isShortestDist_one_of_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_ge_two_iff : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {u v : Fin n} {k : ℕ},
+  PolygonDissectionShortestPaths.IsShortestDist n D u v k →
+    2 ≤ k → u ≠ v ∧ ¬PolygonDissectionShortestPaths.DissectionAdj n D u v
+'PolygonDissectionShortestPaths.isShortestDist_ge_two_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walkCount_zero : ∀ {n : ℕ} (D : Finset (Sym2 (Fin n))) (u : Fin n),
+  PolygonDissectionShortestPaths.walkCount n D 0 u u = 1
+'PolygonDissectionShortestPaths.walkCount_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walkCount_one_of_adj : ∀ {n : ℕ} (D : Finset (Sym2 (Fin n))) {u v : Fin n},
+  PolygonDissectionShortestPaths.DissectionAdj n D u v → PolygonDissectionShortestPaths.walkCount n D 1 u v = 1
+'PolygonDissectionShortestPaths.walkCount_one_of_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walkCount_symm : ∀ {n : ℕ} (D : Finset (Sym2 (Fin n))) (k : ℕ) (u v : Fin n),
+  PolygonDissectionShortestPaths.walkCount n D k u v = PolygonDissectionShortestPaths.walkCount n D k v u
+'PolygonDissectionShortestPaths.walkCount_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.mem_nextNeighbors_iff : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k : ℕ} {u v x : Fin n},
+  x ∈ PolygonDissectionShortestPaths.nextNeighbors n D k u v ↔
+    PolygonDissectionShortestPaths.DissectionAdj n D u x ∧ PolygonDissectionShortestPaths.IsShortestDist n D x v k
+'PolygonDissectionShortestPaths.mem_nextNeighbors_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walkCount_succ_eq_sum : ∀ {n : ℕ} (D : Finset (Sym2 (Fin n))) {k : ℕ} {u v : Fin n},
+  PolygonDissectionShortestPaths.IsShortestDist n D u v (k + 1) →
+    PolygonDissectionShortestPaths.walkCount n D (k + 1) u v =
+      ∑ x ∈ PolygonDissectionShortestPaths.nextNeighbors n D k u v, PolygonDissectionShortestPaths.walkCount n D k x v
+'PolygonDissectionShortestPaths.walkCount_succ_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.rotFin_isBoundaryAdj_iff : ∀ {n : ℕ} (r : ℕ) (u v : Fin n),
+  PolygonDissectionShortestPaths.IsBoundaryAdj n ((PolygonDissectionShortestPaths.rotPerm r) u)
+      ((PolygonDissectionShortestPaths.rotPerm r) v) ↔
+    PolygonDissectionShortestPaths.IsBoundaryAdj n u v
+'PolygonDissectionShortestPaths.rotFin_isBoundaryAdj_iff' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.rotFin_clockwiseDist : ∀ {n : ℕ} (r : ℕ) (u v : Fin n),
+  PolygonDissectionShortestPaths.clockwiseDist n ((PolygonDissectionShortestPaths.rotPerm r) u)
+      ((PolygonDissectionShortestPaths.rotPerm r) v) =
+    PolygonDissectionShortestPaths.clockwiseDist n u v
+'PolygonDissectionShortestPaths.rotFin_clockwiseDist' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.rotFin_strictlyBetween_iff : ∀ {n : ℕ} (r : ℕ) (u v w : Fin n),
+  PolygonDissectionShortestPaths.StrictlyBetween n ((PolygonDissectionShortestPaths.rotPerm r) u)
+      ((PolygonDissectionShortestPaths.rotPerm r) v) ((PolygonDissectionShortestPaths.rotPerm r) w) ↔
+    PolygonDissectionShortestPaths.StrictlyBetween n u v w
+'PolygonDissectionShortestPaths.rotFin_strictlyBetween_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.mem_rotDissection_iff : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n))) (u v : Fin n),
+  s((PolygonDissectionShortestPaths.rotPerm r) u, (PolygonDissectionShortestPaths.rotPerm r) v) ∈
+      PolygonDissectionShortestPaths.rotDissection r D ↔
+    s(u, v) ∈ D
+'PolygonDissectionShortestPaths.mem_rotDissection_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.rotDissection_isDissection_iff : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n))),
+  PolygonDissectionShortestPaths.IsDissection n (PolygonDissectionShortestPaths.rotDissection r D) ↔
+    PolygonDissectionShortestPaths.IsDissection n D
+'PolygonDissectionShortestPaths.rotDissection_isDissection_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@PolygonDissectionShortestPaths.rotDissection_adj_iff : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n))) (u v : Fin n),
+  PolygonDissectionShortestPaths.DissectionAdj n (PolygonDissectionShortestPaths.rotDissection r D)
+      ((PolygonDissectionShortestPaths.rotPerm r) u) ((PolygonDissectionShortestPaths.rotPerm r) v) ↔
+    PolygonDissectionShortestPaths.DissectionAdj n D u v
+'PolygonDissectionShortestPaths.rotDissection_adj_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.rotDissection_walk_iff : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n))) {k : ℕ}
+  (u v : Fin n) (p : Fin (k + 1) → Fin n),
+  (PolygonDissectionShortestPaths.IsWalk n (PolygonDissectionShortestPaths.rotDissection r D) k
+      ((PolygonDissectionShortestPaths.rotPerm r) u) ((PolygonDissectionShortestPaths.rotPerm r) v) fun i =>
+      (PolygonDissectionShortestPaths.rotPerm r) (p i)) ↔
+    PolygonDissectionShortestPaths.IsWalk n D k u v p
+'PolygonDissectionShortestPaths.rotDissection_walk_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.rotDissection_shortestDist_iff : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n)))
+  (u v : Fin n) (k : ℕ),
+  PolygonDissectionShortestPaths.IsShortestDist n (PolygonDissectionShortestPaths.rotDissection r D)
+      ((PolygonDissectionShortestPaths.rotPerm r) u) ((PolygonDissectionShortestPaths.rotPerm r) v) k ↔
+    PolygonDissectionShortestPaths.IsShortestDist n D u v k
+'PolygonDissectionShortestPaths.rotDissection_shortestDist_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@PolygonDissectionShortestPaths.rotDissection_walkCount : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n))) (k : ℕ)
+  (u v : Fin n),
+  PolygonDissectionShortestPaths.walkCount n (PolygonDissectionShortestPaths.rotDissection r D) k
+      ((PolygonDissectionShortestPaths.rotPerm r) u) ((PolygonDissectionShortestPaths.rotPerm r) v) =
+    PolygonDissectionShortestPaths.walkCount n D k u v
+'PolygonDissectionShortestPaths.rotDissection_walkCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.rotDissection_hasShortestPathCount_iff : ∀ {n : ℕ} (r : ℕ) (D : Finset (Sym2 (Fin n)))
+  (u v : Fin n) (s : ℕ),
+  PolygonDissectionShortestPaths.HasShortestPathCount n (PolygonDissectionShortestPaths.rotDissection r D)
+      ((PolygonDissectionShortestPaths.rotPerm r) u) ((PolygonDissectionShortestPaths.rotPerm r) v) s ↔
+    PolygonDissectionShortestPaths.HasShortestPathCount n D u v s
+'PolygonDissectionShortestPaths.rotDissection_hasShortestPathCount_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PolygonDissectionShortestPaths.level_le : ∀ (m : ℕ) (x : Fin (2 * m)), PolygonDissectionShortestPaths.level m x ≤ m
+'PolygonDissectionShortestPaths.level_le' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_vZero : ∀ {m : ℕ} (hm : 1 ≤ m),
+  PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.vZero hm) = 0
+'PolygonDissectionShortestPaths.level_vZero' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_vAntip : ∀ {m : ℕ} (hm : 1 ≤ m),
+  PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.vAntip hm) = m
+'PolygonDissectionShortestPaths.level_vAntip' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_eq_zero_iff : ∀ {m : ℕ} (hm : 1 ≤ m) (x : Fin (2 * m)),
+  PolygonDissectionShortestPaths.level m x = 0 ↔ x = PolygonDissectionShortestPaths.vZero hm
+'PolygonDissectionShortestPaths.level_eq_zero_iff' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_eq_m_iff : ∀ {m : ℕ} (hm : 1 ≤ m) (x : Fin (2 * m)),
+  PolygonDissectionShortestPaths.level m x = m ↔ x = PolygonDissectionShortestPaths.vAntip hm
+'PolygonDissectionShortestPaths.level_eq_m_iff' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_arcA : ∀ {m : ℕ} (i : ℕ) (hi : i ≤ m) (hm : 1 ≤ m),
+  PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.arcA i hi hm) = i
+'PolygonDissectionShortestPaths.level_arcA' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_arcB : ∀ {m : ℕ} (i : ℕ) (hi : 1 ≤ i) (him : i < m),
+  PolygonDissectionShortestPaths.level m (PolygonDissectionShortestPaths.arcB i hi him) = i
+'PolygonDissectionShortestPaths.level_arcB' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.level_cases : ∀ {m : ℕ} (hm : 1 ≤ m) {i : ℕ} (hi1 : 1 ≤ i) (him : i < m)
+  {x : Fin (2 * m)} (hx : PolygonDissectionShortestPaths.level m x = i),
+  x = PolygonDissectionShortestPaths.arcA i ⋯ hm ∨ x = PolygonDissectionShortestPaths.arcB i hi1 him
+'PolygonDissectionShortestPaths.level_cases' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.arcA_ne_arcB : ∀ {m : ℕ} (hm : 1 ≤ m) {i j : ℕ} (hi : i ≤ m) (hj1 : 1 ≤ j)
+  (hjm : j < m), PolygonDissectionShortestPaths.arcA i hi hm ≠ PolygonDissectionShortestPaths.arcB j hj1 hjm
+'PolygonDissectionShortestPaths.arcA_ne_arcB' depends on axioms: [propext, Quot.sound]
+@PolygonDissectionShortestPaths.boundaryAdj_level_diff : ∀ {m : ℕ},
+  1 ≤ m →
+    ∀ {x y : Fin (2 * m)},
+      PolygonDissectionShortestPaths.IsBoundaryAdj (2 * m) x y →
+        PolygonDissectionShortestPaths.level m y ≤ PolygonDissectionShortestPaths.level m x + 1 ∧
+          PolygonDissectionShortestPaths.level m x ≤ PolygonDissectionShortestPaths.level m y + 1
+'PolygonDissectionShortestPaths.boundaryAdj_level_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.boundary_walk_to_zero : ∀ {m : ℕ} (hm : 1 ≤ m) (D : Finset (Sym2 (Fin (2 * m))))
+  (x : Fin (2 * m)),
+  ∃ p,
+    PolygonDissectionShortestPaths.IsWalk (2 * m) D (PolygonDissectionShortestPaths.level m x)
+      (PolygonDissectionShortestPaths.vZero hm) x p
+'PolygonDissectionShortestPaths.boundary_walk_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.boundary_walk_to_antip : ∀ {m : ℕ} (hm : 1 ≤ m) (D : Finset (Sym2 (Fin (2 * m))))
+  (x : Fin (2 * m)),
+  ∃ p,
+    PolygonDissectionShortestPaths.IsWalk (2 * m) D (m - PolygonDissectionShortestPaths.level m x) x
+      (PolygonDissectionShortestPaths.vAntip hm) p
+'PolygonDissectionShortestPaths.boundary_walk_to_antip' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.walk_concat : ∀ {n : ℕ} {D : Finset (Sym2 (Fin n))} {k₁ k₂ : ℕ} {a b c : Fin n}
+  {p₁ : Fin (k₁ + 1) → Fin n} {p₂ : Fin (k₂ + 1) → Fin n},
+  PolygonDissectionShortestPaths.IsWalk n D k₁ a b p₁ →
+    PolygonDissectionShortestPaths.IsWalk n D k₂ b c p₂ → ∃ p, PolygonDissectionShortestPaths.IsWalk n D (k₁ + k₂) a c p
+'PolygonDissectionShortestPaths.walk_concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.isShortestDist_zero_m_iff_ladder : ∀ {m : ℕ} (hm : 2 ≤ m)
+  {D : Finset (Sym2 (Fin (2 * m)))},
+  PolygonDissectionShortestPaths.IsDissection (2 * m) D →
+    (PolygonDissectionShortestPaths.IsShortestDist (2 * m) D (PolygonDissectionShortestPaths.vZero ⋯)
+        (PolygonDissectionShortestPaths.vAntip ⋯) m ↔
+      ∀ e ∈ D, PolygonDissectionShortestPaths.IsLadderEdge m ⋯ e)
+'PolygonDissectionShortestPaths.isShortestDist_zero_m_iff_ladder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@PolygonDissectionShortestPaths.ladder_edges_cross_iff : ∀ {m : ℕ} (hm : 2 ≤ m) {i j i' j' : ℕ},
+  1 ≤ i →
+    ∀ (him : i < m) (hj1 : 1 ≤ j) (hjm : j < m),
+      1 ≤ i' →
+        ∀ (him' : i' < m) (hj1' : 1 ≤ j') (hjm' : j' < m),
+          i = j ∨ i + 1 = j ∨ j + 1 = i →
+            i' = j' ∨ i' + 1 = j' ∨ j' + 1 = i' →
+              (PolygonDissectionShortestPaths.ChordsCross (2 * m)
+                  s(PolygonDissectionShortestPaths.arcA i ⋯ ⋯, PolygonDissectionShortestPaths.arcB j hj1 hjm)
+                  s(PolygonDissectionShortestPaths.arcA i' ⋯ ⋯, PolygonDissectionShortestPaths.arcB j' hj1' hjm') ↔
+                i' = i + 1 ∧ j = i + 1 ∧ j' = i ∨ i = i' + 1 ∧ j' = i' + 1 ∧ j = i')
+'PolygonDissectionShortestPaths.ladder_edges_cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.buildAltLadder_isDissection : ∀ {m : ℕ} (hm : 2 ≤ m) (dir : Bool)
+  (rungs : Fin (m - 1) → Bool),
+  PolygonDissectionShortestPaths.IsDissection (2 * m) (PolygonDissectionShortestPaths.buildAltLadder m hm dir rungs)
+'PolygonDissectionShortestPaths.buildAltLadder_isDissection' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PolygonDissectionShortestPaths.extremal_zero_m_iff_buildAltLadder : ∀ {m : ℕ} (hm : 2 ≤ m)
+  (D : Finset (Sym2 (Fin (2 * m)))),
+  PolygonDissectionShortestPaths.IsExtremalPair m D (PolygonDissectionShortestPaths.vZero ⋯)
+      (PolygonDissectionShortestPaths.vAntip ⋯) ↔
+    ∃ dir rungs, D = PolygonDissectionShortestPaths.buildAltLadder m hm dir rungs
+'PolygonDissectionShortestPaths.extremal_zero_m_iff_buildAltLadder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@PolygonDissectionShortestPaths.buildAltLadder_inj_ge_three : ∀ {m : ℕ} (hm : 3 ≤ m) {d1 d2 : Bool}
+  {r1 r2 : Fin (m - 1) → Bool},
+  PolygonDissectionShortestPaths.buildAltLadder m ⋯ d1 r1 = PolygonDissectionShortestPaths.buildAltLadder m ⋯ d2 r2 →
+    d1 = d2 ∧ r1 = r2
+'PolygonDissectionShortestPaths.buildAltLadder_inj_ge_three' depends on axioms: [propext, Classical.choice, Quot.sound]

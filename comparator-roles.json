@@ -1,0 +1,19 @@
+{
+  "schema": "comparator-roles/1",
+  "comparator": "comparator.json",
+  "roles_doc": {
+    "core": "main extremal bound, classification, uniqueness, or exact count theorem for polygon dissection shortest paths",
+    "aux": "supporting distance existence and uniqueness lemma, compared for completeness"
+  },
+  "roles": {
+    "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "aux",
+    "PolygonDissectionShortestPaths.shortest_paths_le_fib": "core",
+    "PolygonDissectionShortestPaths.max_shortest_paths_even": "core",
+    "PolygonDissectionShortestPaths.max_shortest_paths_odd": "core",
+    "PolygonDissectionShortestPaths.extremal_pair_antipodal": "core",
+    "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "core",
+    "PolygonDissectionShortestPaths.extremal_pair_unique": "core",
+    "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "core",
+    "PolygonDissectionShortestPaths.count_extremal_dissections_small": "core"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "623cd19ec65a71f3e06fc4a8ff1575915c331ba4a0a4aacfea027fc23b0cf1f6",
+    "lake-manifest.json": "d1e0cac800e4ed74df11b41eb4e9df8bb982450688e605574da15827bdada645",
+    "lakefile.toml": "858807118de2144498d2a7b7534341b6dcb44e353a71f32a5ca8a755cfefc50a",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "792ff852019fbbc3420ea0a43a6d4729c6cbfa68828a6cb75781c1d03bc91754",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PolygonDissectionShortestPaths.count_extremal_dissections_small",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "PolygonDissectionShortestPaths.walkCount",
+        "details": [
+          "Nat.card"
+        ],
+        "kind": "junk_value_api"
+      }
+    ],
+    "nonvacuity": {
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "∃ (m : ℕ) (_ : 4 ≤ m), True",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "True",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "∃ (m : ℕ) (_ : 2 ≤ m) (u : Fin (2 * m)) (v : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsAntipodal m u v), True",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "∃ (m : ℕ) (_ : 2 ≤ m) (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u v), True",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "∃ (m : ℕ) (_ : 4 ≤ m) (D : Finset (Sym2 (Fin (2 * m)))) (u : Fin (2 * m)) (v : Fin (2 * m)) (u' : Fin (2 * m)) (v' : Fin (2 * m)) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u v) (_ : PolygonDissectionShortestPaths.IsExtremalPair m D u' v'), True",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "∃ (m : ℕ) (_ : 2 ≤ m), True",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "∃ (m : ℕ) (_ : 2 ≤ m), True",
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "∃ (n : ℕ) (_ : 3 ≤ n) (D : Finset (Sym2 (Fin n))) (_ : PolygonDissectionShortestPaths.IsDissection n D) (u : Fin n) (v : Fin n), True",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "∃ (n : ℕ) (_ : 3 ≤ n) (D : Finset (Sym2 (Fin n))) (_ : PolygonDissectionShortestPaths.IsDissection n D) (u : Fin n) (v : Fin n) (k : ℕ) (_ : PolygonDissectionShortestPaths.IsShortestDist n D u v k), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "PolygonDissectionShortestPaths.count_extremal_dissections_ge_four": "4e8807608e3f7289682559a859bc092206fad8e43fb889d085f18e59e88fcde8",
+      "PolygonDissectionShortestPaths.count_extremal_dissections_small": "395269702a079acb3fb60c96cd952dc32b990871901364b8667ad2efaf347ff0",
+      "PolygonDissectionShortestPaths.count_extremal_for_antipodal_pair": "6d0167ff4dbe0a47642a0cc8b990bc64fa81df1cb2e1a7811243a8789eb6f3ce",
+      "PolygonDissectionShortestPaths.extremal_pair_antipodal": "52ed788bdb3cc3e6f1d2538c9ae04fc12b8289e1dc0855d62944fde8dabded71",
+      "PolygonDissectionShortestPaths.extremal_pair_unique": "590a1ce76a1159ab68ec904cd4c86bb1d1b08b8eefa5e5d8addb663b6c9932b4",
+      "PolygonDissectionShortestPaths.max_shortest_paths_even": "75fe2794effc05c1ecd831d9f5690d1093a4e0f56b722315e9c4b94a55ba741d",
+      "PolygonDissectionShortestPaths.max_shortest_paths_odd": "af55936a2f8629bf2aa0056475662462bc7e4a925799e7038f1c3c5a1b6cba91",
+      "PolygonDissectionShortestPaths.shortest_dist_exists_unique": "add437775b974fee0769dac7419f30a7110933f5e4c100c79d2e62602a6e1314",
+      "PolygonDissectionShortestPaths.shortest_paths_le_fib": "0569ce03d748557bf3c244eb8ae105e9109d02dc840a6c37495caccce09e5f46"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "PolygonDissectionShortestPaths"
+}

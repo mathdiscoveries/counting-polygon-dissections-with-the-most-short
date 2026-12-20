@@ -1,0 +1,180 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Counting Polygon Dissections with the Most Shortest Paths"
+  description: "A dissection D of a cyclically labelled convex n-gon is any set of pairwise non-crossing diagonals (the empty set and triangulations included), forming an outerplanar graph G(D) with boundary edges plus D. Using Fibonacci indexing F_1 = F_2 = 1, we prove unconditionally in pure-kernel Lean 4 that any pair of vertices at distance k in G(D) has at most F_{k+1} shortest paths, giving exact maximum M(2m) = M(2m+1) = F_{m+1} for all m >= 2 (the maximum also follows from Wang, Gyori, Tompkins, and Zhao, arXiv:2604.11525 Section 4). For the 2m-gon, every maximizing pair is antipodal at distance m, forcing a ladder dissection with alternating slanted diagonals and free rungs, giving exactly 2^m maximizing dissections per antipodal pair for m >= 3 (2 for m = 2). For m >= 4 every extremal dissection has a unique extremal pair, yielding exact count m * 2^m, with sharp small cases 3 (m = 2) and 21 (m = 3). Companion page: https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO"]
+  msc2020: ["05C30", "05C38", "05C12"]
+
+sources:
+  - title: "Counting Polygon Dissections with the Most Shortest Paths"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short"
+    type: paper
+    location: "https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion research destination formalizing the Fibonacci bound (C1), exact maxima M(2m) = M(2m+1) = F_{m+1} (C2-C3), antipodality and distance m (C4), fixed-pair enumeration 2^m / 2 (C5), unordered extremal-pair uniqueness for m >= 4 (C6), and exact global counts m * 2^m, 3, 21 (C7-C8) plus shortest-distance existence/uniqueness (A1) across the 9 compared theorems; the full structural alternating-slant ladder characterization equivalence (extremal_zero_m_iff_buildAltLadder) is proved and axiom-checked in the supporting library (PolygonDissectionShortestPaths/LaddersAndCounting.lean) outside the 9-theorem Comparator selection. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "The number of induced paths in outerplanar graphs"
+    authors:
+      - "Wang"
+      - "Gyori"
+      - "Tompkins"
+      - "Zhao"
+    id: "https://arxiv.org/abs/2604.11525"
+    type: paper
+    location: "arXiv:2604.11525v1 (13 Apr 2026), Section 4"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source read in full (Section 4): proves at most F_{k+1} induced paths of length k between two fixed vertices in an outerplanar graph and exhibits the rung-free lower-bound graph G_t, implying the maximum value F_{m+1} without counting all maximizing dissections. Not a dependency of the self-contained Lean proofs."
+  - title: "Geodesic Rosen continued fractions"
+    authors:
+      - "Short"
+      - "Walker"
+    id: "https://arxiv.org/abs/1310.1585"
+    type: paper
+    location: "arXiv:1310.1585v2 (2013/2015), Section 6 (Theorem 6.1, Figure 6.2(c))"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Primary construction antecedent read in full (Section 6, pp. 16-17): proves Fibonacci geodesic-count bounds in q-chains parameterized by corridor polygon count rather than edge distance, and exhibits in Theorem 6.1 / Figure 6.2(c) the extremal 4-chain of r = m - 1 quadrilaterals (2m vertices), which is the same rung-free alternating ladder witness attaining F_{m+1}, without classifying optional rungs or enumerating all extremal labelled 2m-gon dissections. Not a dependency of the self-contained Lean proofs."
+  - title: "The Maximum Number of Shortest Paths in Graphs"
+    authors:
+      - "Yu"
+      - "Zhu"
+    id: "https://arxiv.org/abs/2609.02334"
+    type: paper
+    location: "arXiv:2609.02334 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv abstract checked): studies maximum shortest-path counts in degree-bounded graphs rather than convex polygon dissections. Not a dependency of the self-contained Lean proofs."
+  - title: "Label-based routing for a family of small-world Farey graphs"
+    authors:
+      - "Yinhu Zhai"
+      - "Yinhe Wang"
+    id: "https://doi.org/10.1038/srep25621"
+    type: paper
+    location: "Scientific Reports 6, 25621 (2016), doi:10.1038/srep25621"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Open-access background source (abstract verified): computes Fibonacci-product shortest-path counts in a recursive family of small-world Farey graphs without counting extremal labelled 2m-gon dissections. Not a dependency of the self-contained Lean proofs."
+  - title: "On the Number of Shortest Paths in Graphs"
+    authors:
+      - "Itai Benjamini"
+      - "Elad Tzalik"
+    id: "https://arxiv.org/abs/2311.10014"
+    type: paper
+    location: "arXiv:2311.10014v1 (2023)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv abstract verified): proves degree-bounded upper bounds on shortest paths between two vertices at distance t; distinct graph class from polygon dissections. Not a dependency of the Lean proofs."
+  - title: "Counting geodesic paths in graphs"
+    authors:
+      - "Martin Knor"
+      - "Jelena Sedlar"
+      - "Riste Skrekovski"
+      - "Xiao-Dong Zhang"
+    id: "https://arxiv.org/abs/2604.04907"
+    type: paper
+    location: "arXiv:2604.04907v2 (2026)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv abstract verified): studies the geodesic subpath number summed over all vertex pairs rather than single-pair maximization and dissection counting. Not a dependency of the Lean proofs."
+  - title: "Generalized Outerplanar Turan numbers and maximum number of k-vertex subtrees"
+    authors:
+      - "David Matolcsi"
+      - "Zoltan Lorant Nagy"
+    id: "https://arxiv.org/abs/2102.11746"
+    type: paper
+    location: "arXiv:2102.11746v1 (2021)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv abstract verified): determines generalized outerplanar Turan numbers for cycles and paths; different global quantity from fixed-pair shortest-path maximization. Not a dependency of the Lean proofs."
+  - title: "Largest values of the Stern sequence, alternating binary expansions and continuants"
+    authors:
+      - "Roland Paulin"
+    id: "https://arxiv.org/abs/1608.08322"
+    type: paper
+    location: "arXiv:1608.08322v1 (2016)"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background source (arXiv abstract verified): studies largest values in rows of Stern's diatomic array via alternating binary expansions, continuants, and Fibonacci identities; algebraic context for the adjacent-pair ladder transfer operations without polygon-dissection classification or enumeration. Not a dependency of the Lean proofs."
+  - title: "OEIS A103609: Fibonacci numbers repeated"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A103609"
+    type: other
+    location: "https://oeis.org/A103609"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background sequence record read from OEIS; lists a(n) = F_{floor(n/2)} (offset 0), matching M(n) = a(n+2) numerically without a polygon-dissection interpretation. Not a dependency of the Lean proofs."
+  - title: "OEIS A036289: a(n) = n * 2^n"
+    authors:
+      - "OEIS Foundation Inc."
+    id: "https://oeis.org/A036289"
+    type: other
+    location: "https://oeis.org/A036289"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background sequence record read from OEIS; matches m * 2^m numerically without a polygon-dissection shortest-path interpretation. Not a dependency of the Lean proofs."
+
+related_formalizations: []
+
+status:
+  scope: "100% pure-kernel Lean 4 (v4.35.0 with targeted Mathlib imports; zero sorry, zero native_decide, standard axioms only in Solution.lean and the PolygonDissectionShortestPaths library; Challenge.lean intentionally holds Palomar Comparator sorry placeholders). All 9 compared theorems (8 core bound, maximum, antipodality/distance, fixed-pair enumeration, uniqueness, and global enumeration theorems + 1 auxiliary shortest-distance lemma) are proved unconditionally with zero external hypotheses; the full alternating-slant ladder characterization equivalence (extremal_zero_m_iff_buildAltLadder) is proved unconditionally in the supporting library (LaddersAndCounting.lean, axiom-checked in Verify.lean) outside the 9-theorem Comparator selection."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model names, versions, and session logs are not included in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM and local machine"
+      prompting_notes: "The human author selected the problem scope, built and operated the automated workflow, and curated the repository; automated AI systems carried out mathematical discovery, proof drafting, Lean 4 formalization, and statement-fidelity checks, while local mechanical verification was performed by the Lean 4 kernel (lake build on Solution.lean and PolygonDissectionShortestPaths, plus Verify.lean axiom checks; Challenge.lean retains Palomar Comparator sorry placeholders, and independent Palomar Comparator verification runs in the Palomar submission pipeline after submission)."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel performed local mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI systems (automated statement-fidelity assessment)"
+  notes: "Checked locally via PolygonDissectionShortestPaths/Verify.lean across 83 explicitly listed theorems and lemmas (including all 9 compared theorems and the library theorem extremal_zero_m_iff_buildAltLadder; public definitions such as walkCount and buildAltLadder have no direct axiom query; Solution.lean re-exports PolygonDissectionShortestPaths, and PolygonDissectionShortestPaths/Sanity.lean is built separately with definition tests and canonical hypothesis-satisfiability witnesses; zero sorry outside Challenge.lean stubs, zero native_decide, standard axioms only). An automated statement-fidelity assessment mapped all 9 formal Lean theorem statements against their informal statements, witness checks, and domain conventions. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "PolygonDissectionShortestPaths"
+  theorems:
+    - name: "shortest_dist_exists_unique"
+      informal: "A1 (Proposition 1): Every pair of vertices in any dissection of an n-gon (n >= 3) has a unique shortest-path distance k with 2k <= n."
+    - name: "shortest_paths_le_fib"
+      informal: "C1 (Lemma 2): In any dissection of an n-gon (n >= 3), if d_D(u, v) = k then sigma_D(u, v) <= F_{k+1}."
+    - name: "max_shortest_paths_even"
+      informal: "C2 (Theorem 3, even n = 2m): For every m >= 2, M(2m) = F_{m+1}."
+    - name: "max_shortest_paths_odd"
+      informal: "C3 (Theorem 4, odd n = 2m + 1): For every m >= 2, M(2m + 1) = F_{m+1}."
+    - name: "extremal_pair_antipodal"
+      informal: "C4 (Theorem 5, antipodality): For m >= 2, any pair attaining sigma_D(u, v) = F_{m+1} on a 2m-gon is antipodal at distance m."
+    - name: "count_extremal_for_antipodal_pair"
+      informal: "C5 (Theorem 6, fixed-pair count): Each fixed antipodal pair of the 2m-gon has 2^m extremal dissections for m >= 3 and 2 for m = 2."
+    - name: "extremal_pair_unique"
+      informal: "C6 (Lemma 7): For m >= 4, every extremal dissection of the 2m-gon has a unique unordered extremal pair."
+    - name: "count_extremal_dissections_ge_four"
+      informal: "C7 (Theorem 8, general count): For every m >= 4, exactly m * 2^m labelled dissections of the 2m-gon attain F_{m+1}."
+    - name: "count_extremal_dissections_small"
+      informal: "C8 (Theorem 9, small cases): Exactly 3 labelled dissections for m = 2 (square) and 21 for m = 3 (hexagon) attain F_{m+1}."
