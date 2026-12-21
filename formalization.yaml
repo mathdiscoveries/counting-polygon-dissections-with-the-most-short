@@ -18,12 +18,12 @@ sources:
   - title: "Counting Polygon Dissections with the Most Shortest Paths"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short"
+    id: "https://doi.org/10.5281/zenodo.25502631"
     type: paper
-    location: "https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short"
+    location: "https://doi.org/10.5281/zenodo.25502631"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion research destination formalizing the Fibonacci bound (C1), exact maxima M(2m) = M(2m+1) = F_{m+1} (C2-C3), antipodality and distance m (C4), fixed-pair enumeration 2^m / 2 (C5), unordered extremal-pair uniqueness for m >= 4 (C6), and exact global counts m * 2^m, 3, 21 (C7-C8) plus shortest-distance existence/uniqueness (A1) across the 9 compared theorems; the full structural alternating-slant ladder characterization equivalence (extremal_zero_m_iff_buildAltLadder) is proved and axiom-checked in the supporting library (PolygonDissectionShortestPaths/LaddersAndCounting.lean) outside the 9-theorem Comparator selection. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion research destination formalizing the Fibonacci bound (C1), exact maxima M(2m) = M(2m+1) = F_{m+1} (C2-C3), antipodality and distance m (C4), fixed-pair enumeration 2^m / 2 (C5), unordered extremal-pair uniqueness for m >= 4 (C6), and exact global counts m * 2^m, 3, 21 (C7-C8) plus shortest-distance existence/uniqueness (A1) across the 9 compared theorems; the full structural alternating-slant ladder characterization equivalence (extremal_zero_m_iff_buildAltLadder) is proved and axiom-checked in the supporting library (PolygonDissectionShortestPaths/LaddersAndCounting.lean) outside the 9-theorem Comparator selection. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short."
   - title: "The number of induced paths in outerplanar graphs"
     authors:
       - "Wang"
