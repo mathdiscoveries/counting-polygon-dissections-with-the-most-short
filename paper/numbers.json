@@ -1,0 +1,1255 @@
+{
+  "checks": [
+    {
+      "detail": "n=4",
+      "name": "schroder_count_n4",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 4",
+      "name": "dist_bound_all_pairs_n4",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=4",
+      "name": "fib_bound_all_pairs_n4",
+      "ok": true
+    },
+    {
+      "detail": "M(4)=2",
+      "name": "exact_max_n4",
+      "ok": true
+    },
+    {
+      "detail": "n=4",
+      "name": "antipodal_all_extremal_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_even_ext_count_n4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fixed_pair_count_m2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "non_antipodal_max_m2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_fixed_pair_m2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_global_m2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m2_overlap_count",
+      "ok": true
+    },
+    {
+      "detail": "n=5",
+      "name": "schroder_count_n5",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 5",
+      "name": "dist_bound_all_pairs_n5",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=5",
+      "name": "fib_bound_all_pairs_n5",
+      "ok": true
+    },
+    {
+      "detail": "M(5)=2",
+      "name": "exact_max_n5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_odd_ext_count_n5",
+      "ok": true
+    },
+    {
+      "detail": "n=6",
+      "name": "schroder_count_n6",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 6",
+      "name": "dist_bound_all_pairs_n6",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=6",
+      "name": "fib_bound_all_pairs_n6",
+      "ok": true
+    },
+    {
+      "detail": "M(6)=3",
+      "name": "exact_max_n6",
+      "ok": true
+    },
+    {
+      "detail": "n=6",
+      "name": "antipodal_all_extremal_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_even_ext_count_n6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fixed_pair_count_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "non_antipodal_max_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_fixed_pair_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_global_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m3_overlap_count",
+      "ok": true
+    },
+    {
+      "detail": "n=7",
+      "name": "schroder_count_n7",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 7",
+      "name": "dist_bound_all_pairs_n7",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=7",
+      "name": "fib_bound_all_pairs_n7",
+      "ok": true
+    },
+    {
+      "detail": "M(7)=3",
+      "name": "exact_max_n7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_odd_ext_count_n7",
+      "ok": true
+    },
+    {
+      "detail": "n=8",
+      "name": "schroder_count_n8",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 8",
+      "name": "dist_bound_all_pairs_n8",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=8",
+      "name": "fib_bound_all_pairs_n8",
+      "ok": true
+    },
+    {
+      "detail": "M(8)=5",
+      "name": "exact_max_n8",
+      "ok": true
+    },
+    {
+      "detail": "n=8",
+      "name": "antipodal_all_extremal_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_even_ext_count_n8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fixed_pair_count_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "non_antipodal_max_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_fixed_pair_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_global_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m4_unique_pair",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rung_hist_binomial_m4",
+      "ok": true
+    },
+    {
+      "detail": "n=9",
+      "name": "schroder_count_n9",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 9",
+      "name": "dist_bound_all_pairs_n9",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=9",
+      "name": "fib_bound_all_pairs_n9",
+      "ok": true
+    },
+    {
+      "detail": "M(9)=5",
+      "name": "exact_max_n9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_odd_ext_count_n9",
+      "ok": true
+    },
+    {
+      "detail": "n=10",
+      "name": "schroder_count_n10",
+      "ok": true
+    },
+    {
+      "detail": "2k <= 10",
+      "name": "dist_bound_all_pairs_n10",
+      "ok": true
+    },
+    {
+      "detail": "sigma <= F_{k+1} for n=10",
+      "name": "fib_bound_all_pairs_n10",
+      "ok": true
+    },
+    {
+      "detail": "M(10)=8",
+      "name": "exact_max_n10",
+      "ok": true
+    },
+    {
+      "detail": "n=10",
+      "name": "antipodal_all_extremal_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "exact_even_ext_count_n10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "fixed_pair_count_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "non_antipodal_max_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_fixed_pair_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ladder_set_eq_global_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "m5_unique_pair",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "rung_hist_binomial_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m2",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m3",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_fp_count_m10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m4",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m6",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m7",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m8",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m9",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "constructive_global_count_m10",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "extended_even_and_odd_bfs_m2_to_15",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "stern_transfer_trace_m5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_small_m_threshold",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_same_direction_slants",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_crossing_slants",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "neg_control_m5_opposite_degree2_shortcuts",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "even_counts_table_rows": "$2$ & $4$ & $2$ & $2$ & $8$ & $3$ & $5$ & $2$ \\\\\n$3$ & $6$ & $3$ & $8$ & $24$ & $21$ & $3$ & $6$ \\\\\n$4$ & $8$ & $5$ & $16$ & $64$ & $64$ & $0$ & $8$ \\\\\n$5$ & $10$ & $8$ & $32$ & $160$ & $160$ & $0$ & $10$ \\\\\n$6$ & $12$ & $13$ & $64$ & $384$ & $384$ & $0$ & $12$ \\\\\n$7$ & $14$ & $21$ & $128$ & $896$ & $896$ & $0$ & $14$ \\\\\n$8$ & $16$ & $34$ & $256$ & $2,048$ & $2,048$ & $0$ & $16$ \\\\",
+    "exhaustive_table_rows": "$4$ & even & 3 & $2$ & 2 & 3 & small (3) \\\\\n$5$ & odd & 11 & $2$ & --- & 10 & remark \\\\\n$6$ & even & 45 & $3$ & 8 & 21 & small (21) \\\\\n$7$ & odd & 197 & $3$ & --- & 133 & remark \\\\\n$8$ & even & 903 & $5$ & 16 & 64 & 64 \\\\\n$9$ & odd & 4,279 & $5$ & --- & 576 & remark \\\\\n$10$ & even & 20,793 & $8$ & 32 & 160 & 160 \\\\"
+  },
+  "values": {
+    "alt_m5_l1_x": {
+      "auxiliary": true,
+      "key": "alt_m5_l1_x",
+      "note": "Alternating 10-gon ladder x_1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "alt_m5_l1_y": {
+      "auxiliary": true,
+      "key": "alt_m5_l1_y",
+      "note": "Alternating 10-gon ladder y_1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "alt_m5_l2_x": {
+      "auxiliary": true,
+      "key": "alt_m5_l2_x",
+      "note": "Alternating 10-gon ladder x_2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "alt_m5_l2_y": {
+      "auxiliary": true,
+      "key": "alt_m5_l2_y",
+      "note": "Alternating 10-gon ladder y_2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "alt_m5_l3_x": {
+      "auxiliary": true,
+      "key": "alt_m5_l3_x",
+      "note": "Alternating 10-gon ladder x_3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "alt_m5_l3_y": {
+      "auxiliary": true,
+      "key": "alt_m5_l3_y",
+      "note": "Alternating 10-gon ladder y_3",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "alt_m5_l4_x": {
+      "auxiliary": true,
+      "key": "alt_m5_l4_x",
+      "note": "Alternating 10-gon ladder x_4",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "alt_m5_l4_y": {
+      "auxiliary": true,
+      "key": "alt_m5_l4_y",
+      "note": "Alternating 10-gon ladder y_4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "brute_n_max": {
+      "auxiliary": false,
+      "key": "brute_n_max",
+      "note": "Maximum n in exhaustive enumeration",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "ext_count_n10": {
+      "auxiliary": false,
+      "key": "ext_count_n10",
+      "note": "Extremal labelled dissections of the 10-gon",
+      "ratio": null,
+      "raw": "160",
+      "tex": "160",
+      "word": "one hundred sixty"
+    },
+    "ext_count_n4": {
+      "auxiliary": false,
+      "key": "ext_count_n4",
+      "note": "Extremal labelled dissections of the 4-gon",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "ext_count_n5": {
+      "auxiliary": false,
+      "key": "ext_count_n5",
+      "note": "Extremal labelled dissections of the 5-gon",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "ext_count_n6": {
+      "auxiliary": false,
+      "key": "ext_count_n6",
+      "note": "Extremal labelled dissections of the 6-gon",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "ext_count_n7": {
+      "auxiliary": false,
+      "key": "ext_count_n7",
+      "note": "Extremal labelled dissections of the 7-gon",
+      "ratio": null,
+      "raw": "133",
+      "tex": "133",
+      "word": "one hundred thirty-three"
+    },
+    "ext_count_n8": {
+      "auxiliary": false,
+      "key": "ext_count_n8",
+      "note": "Extremal labelled dissections of the 8-gon",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "ext_count_n9": {
+      "auxiliary": false,
+      "key": "ext_count_n9",
+      "note": "Extremal labelled dissections of the 9-gon",
+      "ratio": null,
+      "raw": "576",
+      "tex": "576",
+      "word": "five hundred seventy-six"
+    },
+    "extended_m_max": {
+      "auxiliary": false,
+      "key": "extended_m_max",
+      "note": "Maximum m for extended BFS checks",
+      "ratio": null,
+      "raw": "15",
+      "tex": "15",
+      "word": "fifteen"
+    },
+    "extended_n_max": {
+      "auxiliary": false,
+      "key": "extended_n_max",
+      "note": "Maximum even polygon size 2m for extended BFS checks",
+      "ratio": null,
+      "raw": "30",
+      "tex": "30",
+      "word": "thirty"
+    },
+    "extended_odd_n_max": {
+      "auxiliary": false,
+      "key": "extended_odd_n_max",
+      "note": "Maximum odd polygon size 2m+1 for extended BFS checks",
+      "ratio": null,
+      "raw": "31",
+      "tex": "31",
+      "word": "thirty-one"
+    },
+    "family_ladders_verified": {
+      "auxiliary": false,
+      "key": "family_ladders_verified",
+      "note": "Distinct alternating-slant ladders verified by BFS for m=2..10",
+      "ratio": null,
+      "raw": "2042",
+      "tex": "2042",
+      "word": "two thousand forty-two"
+    },
+    "fib_m10": {
+      "auxiliary": true,
+      "key": "fib_m10",
+      "note": "Fibonacci maximum F_{m+1} for m=10",
+      "ratio": null,
+      "raw": "89",
+      "tex": "89",
+      "word": "eighty-nine"
+    },
+    "fib_m2": {
+      "auxiliary": true,
+      "key": "fib_m2",
+      "note": "Fibonacci maximum F_{m+1} for m=2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "fib_m3": {
+      "auxiliary": true,
+      "key": "fib_m3",
+      "note": "Fibonacci maximum F_{m+1} for m=3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "fib_m4": {
+      "auxiliary": false,
+      "key": "fib_m4",
+      "note": "Fibonacci maximum F_{m+1} for m=4",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "fib_m5": {
+      "auxiliary": false,
+      "key": "fib_m5",
+      "note": "Fibonacci maximum F_{m+1} for m=5",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "fib_m6": {
+      "auxiliary": true,
+      "key": "fib_m6",
+      "note": "Fibonacci maximum F_{m+1} for m=6",
+      "ratio": null,
+      "raw": "13",
+      "tex": "13",
+      "word": "thirteen"
+    },
+    "fib_m7": {
+      "auxiliary": true,
+      "key": "fib_m7",
+      "note": "Fibonacci maximum F_{m+1} for m=7",
+      "ratio": null,
+      "raw": "21",
+      "tex": "21",
+      "word": "twenty-one"
+    },
+    "fib_m8": {
+      "auxiliary": true,
+      "key": "fib_m8",
+      "note": "Fibonacci maximum F_{m+1} for m=8",
+      "ratio": null,
+      "raw": "34",
+      "tex": "34",
+      "word": "thirty-four"
+    },
+    "fib_m9": {
+      "auxiliary": true,
+      "key": "fib_m9",
+      "note": "Fibonacci maximum F_{m+1} for m=9",
+      "ratio": null,
+      "raw": "55",
+      "tex": "55",
+      "word": "fifty-five"
+    },
+    "fp_count_m10": {
+      "auxiliary": true,
+      "key": "fp_count_m10",
+      "note": "Fixed-pair extremal count for m=10",
+      "ratio": null,
+      "raw": "1024",
+      "tex": "1024",
+      "word": "one thousand twenty-four"
+    },
+    "fp_count_m2": {
+      "auxiliary": true,
+      "key": "fp_count_m2",
+      "note": "Fixed-pair extremal count for m=2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "fp_count_m3": {
+      "auxiliary": true,
+      "key": "fp_count_m3",
+      "note": "Fixed-pair extremal count for m=3",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "fp_count_m4": {
+      "auxiliary": true,
+      "key": "fp_count_m4",
+      "note": "Fixed-pair extremal count for m=4",
+      "ratio": null,
+      "raw": "16",
+      "tex": "16",
+      "word": "sixteen"
+    },
+    "fp_count_m5": {
+      "auxiliary": true,
+      "key": "fp_count_m5",
+      "note": "Fixed-pair extremal count for m=5",
+      "ratio": null,
+      "raw": "32",
+      "tex": "32",
+      "word": "thirty-two"
+    },
+    "fp_count_m6": {
+      "auxiliary": true,
+      "key": "fp_count_m6",
+      "note": "Fixed-pair extremal count for m=6",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "fp_count_m7": {
+      "auxiliary": true,
+      "key": "fp_count_m7",
+      "note": "Fixed-pair extremal count for m=7",
+      "ratio": null,
+      "raw": "128",
+      "tex": "128",
+      "word": "one hundred twenty-eight"
+    },
+    "fp_count_m8": {
+      "auxiliary": true,
+      "key": "fp_count_m8",
+      "note": "Fixed-pair extremal count for m=8",
+      "ratio": null,
+      "raw": "256",
+      "tex": "256",
+      "word": "two hundred fifty-six"
+    },
+    "fp_count_m9": {
+      "auxiliary": true,
+      "key": "fp_count_m9",
+      "note": "Fixed-pair extremal count for m=9",
+      "ratio": null,
+      "raw": "512",
+      "tex": "512",
+      "word": "five hundred twelve"
+    },
+    "global_count_m10": {
+      "auxiliary": true,
+      "key": "global_count_m10",
+      "note": "Exact extremal count m*2^m for m=10",
+      "ratio": null,
+      "raw": "10240",
+      "tex": "10{,}240",
+      "word": "ten thousand two hundred forty"
+    },
+    "global_count_m4": {
+      "auxiliary": true,
+      "key": "global_count_m4",
+      "note": "Exact extremal count m*2^m for m=4",
+      "ratio": null,
+      "raw": "64",
+      "tex": "64",
+      "word": "sixty-four"
+    },
+    "global_count_m5": {
+      "auxiliary": true,
+      "key": "global_count_m5",
+      "note": "Exact extremal count m*2^m for m=5",
+      "ratio": null,
+      "raw": "160",
+      "tex": "160",
+      "word": "one hundred sixty"
+    },
+    "global_count_m6": {
+      "auxiliary": true,
+      "key": "global_count_m6",
+      "note": "Exact extremal count m*2^m for m=6",
+      "ratio": null,
+      "raw": "384",
+      "tex": "384",
+      "word": "three hundred eighty-four"
+    },
+    "global_count_m7": {
+      "auxiliary": true,
+      "key": "global_count_m7",
+      "note": "Exact extremal count m*2^m for m=7",
+      "ratio": null,
+      "raw": "896",
+      "tex": "896",
+      "word": "eight hundred ninety-six"
+    },
+    "global_count_m8": {
+      "auxiliary": true,
+      "key": "global_count_m8",
+      "note": "Exact extremal count m*2^m for m=8",
+      "ratio": null,
+      "raw": "2048",
+      "tex": "2048",
+      "word": "two thousand forty-eight"
+    },
+    "global_count_m9": {
+      "auxiliary": true,
+      "key": "global_count_m9",
+      "note": "Exact extremal count m*2^m for m=9",
+      "ratio": null,
+      "raw": "4608",
+      "tex": "4608",
+      "word": "four thousand six hundred eight"
+    },
+    "m2_formula_val": {
+      "auxiliary": false,
+      "key": "m2_formula_val",
+      "note": "Formula m*2^m at m=2",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "m2_multi_pair": {
+      "auxiliary": false,
+      "key": "m2_multi_pair",
+      "note": "Dissections of the 4-gon extremal for 2 antipodal pairs",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "m3_formula_val": {
+      "auxiliary": false,
+      "key": "m3_formula_val",
+      "note": "Formula m*2^m at m=3",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "m3_multi_pair": {
+      "auxiliary": false,
+      "key": "m3_multi_pair",
+      "note": "Dissections of the 6-gon extremal for 2 antipodal pairs",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "m3_triple_pair": {
+      "auxiliary": false,
+      "key": "m3_triple_pair",
+      "note": "Dissections of the 6-gon extremal for 3 antipodal pairs",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "m4_multi_pair": {
+      "auxiliary": false,
+      "key": "m4_multi_pair",
+      "note": "Dissections of the 8-gon extremal for >=2 antipodal pairs",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "m5_multi_pair": {
+      "auxiliary": false,
+      "key": "m5_multi_pair",
+      "note": "Dissections of the 10-gon extremal for >=2 antipodal pairs",
+      "ratio": null,
+      "raw": "0",
+      "tex": "0",
+      "word": "zero"
+    },
+    "max_sp_n10": {
+      "auxiliary": true,
+      "key": "max_sp_n10",
+      "note": "Maximum shortest-path count M(10)",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "max_sp_n4": {
+      "auxiliary": true,
+      "key": "max_sp_n4",
+      "note": "Maximum shortest-path count M(4)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "max_sp_n5": {
+      "auxiliary": true,
+      "key": "max_sp_n5",
+      "note": "Maximum shortest-path count M(5)",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "max_sp_n6": {
+      "auxiliary": true,
+      "key": "max_sp_n6",
+      "note": "Maximum shortest-path count M(6)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "max_sp_n7": {
+      "auxiliary": true,
+      "key": "max_sp_n7",
+      "note": "Maximum shortest-path count M(7)",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "max_sp_n8": {
+      "auxiliary": true,
+      "key": "max_sp_n8",
+      "note": "Maximum shortest-path count M(8)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "max_sp_n9": {
+      "auxiliary": true,
+      "key": "max_sp_n9",
+      "note": "Maximum shortest-path count M(9)",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "negative_controls_count": {
+      "auxiliary": false,
+      "key": "negative_controls_count",
+      "note": "Independent mutated-formula negative controls verified",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "non_antip_max_m4": {
+      "auxiliary": false,
+      "key": "non_antip_max_m4",
+      "note": "Max shortest paths over non-antipodal pairs on 8-gon",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "non_antip_max_m5": {
+      "auxiliary": false,
+      "key": "non_antip_max_m5",
+      "note": "Max shortest paths over non-antipodal pairs on 10-gon",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "recorded_checks_total": {
+      "auxiliary": false,
+      "key": "recorded_checks_total",
+      "note": "Exact count of recorded emit.check verification invariants",
+      "ratio": null,
+      "raw": "83",
+      "tex": "83",
+      "word": "eighty-three"
+    },
+    "rung_hist_m4_j0": {
+      "auxiliary": false,
+      "key": "rung_hist_m4_j0",
+      "note": "Extremal 8-gon dissections with 0 rungs",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "rung_hist_m4_j1": {
+      "auxiliary": false,
+      "key": "rung_hist_m4_j1",
+      "note": "Extremal 8-gon dissections with 1 rungs",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "rung_hist_m4_j2": {
+      "auxiliary": false,
+      "key": "rung_hist_m4_j2",
+      "note": "Extremal 8-gon dissections with 2 rungs",
+      "ratio": null,
+      "raw": "24",
+      "tex": "24",
+      "word": "twenty-four"
+    },
+    "rung_hist_m4_j3": {
+      "auxiliary": false,
+      "key": "rung_hist_m4_j3",
+      "note": "Extremal 8-gon dissections with 3 rungs",
+      "ratio": null,
+      "raw": "8",
+      "tex": "8",
+      "word": "eight"
+    },
+    "rung_hist_m5_j0": {
+      "auxiliary": false,
+      "key": "rung_hist_m5_j0",
+      "note": "Extremal 10-gon dissections with 0 rungs",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "rung_hist_m5_j1": {
+      "auxiliary": false,
+      "key": "rung_hist_m5_j1",
+      "note": "Extremal 10-gon dissections with 1 rungs",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "rung_hist_m5_j2": {
+      "auxiliary": false,
+      "key": "rung_hist_m5_j2",
+      "note": "Extremal 10-gon dissections with 2 rungs",
+      "ratio": null,
+      "raw": "60",
+      "tex": "60",
+      "word": "sixty"
+    },
+    "rung_hist_m5_j3": {
+      "auxiliary": false,
+      "key": "rung_hist_m5_j3",
+      "note": "Extremal 10-gon dissections with 3 rungs",
+      "ratio": null,
+      "raw": "40",
+      "tex": "40",
+      "word": "forty"
+    },
+    "rung_hist_m5_j4": {
+      "auxiliary": false,
+      "key": "rung_hist_m5_j4",
+      "note": "Extremal 10-gon dissections with 4 rungs",
+      "ratio": null,
+      "raw": "10",
+      "tex": "10",
+      "word": "ten"
+    },
+    "same_dir_m4_count": {
+      "auxiliary": false,
+      "key": "same_dir_m4_count",
+      "note": "Shortest paths in 8-gon same-direction slant control",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "same_dir_m5_count": {
+      "auxiliary": false,
+      "key": "same_dir_m5_count",
+      "note": "Shortest paths in 10-gon same-direction slant control",
+      "ratio": null,
+      "raw": "5",
+      "tex": "5",
+      "word": "five"
+    },
+    "same_m5_l1_x": {
+      "auxiliary": true,
+      "key": "same_m5_l1_x",
+      "note": "Same-direction 10-gon ladder x_1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "same_m5_l1_y": {
+      "auxiliary": true,
+      "key": "same_m5_l1_y",
+      "note": "Same-direction 10-gon ladder y_1",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "same_m5_l2_x": {
+      "auxiliary": true,
+      "key": "same_m5_l2_x",
+      "note": "Same-direction 10-gon ladder x_2",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "same_m5_l2_y": {
+      "auxiliary": true,
+      "key": "same_m5_l2_y",
+      "note": "Same-direction 10-gon ladder y_2",
+      "ratio": null,
+      "raw": "2",
+      "tex": "2",
+      "word": "two"
+    },
+    "same_m5_l3_x": {
+      "auxiliary": true,
+      "key": "same_m5_l3_x",
+      "note": "Same-direction 10-gon ladder x_3",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "same_m5_l3_y": {
+      "auxiliary": true,
+      "key": "same_m5_l3_y",
+      "note": "Same-direction 10-gon ladder y_3",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "same_m5_l4_x": {
+      "auxiliary": true,
+      "key": "same_m5_l4_x",
+      "note": "Same-direction 10-gon ladder x_4",
+      "ratio": null,
+      "raw": "1",
+      "tex": "1",
+      "word": "one"
+    },
+    "same_m5_l4_y": {
+      "auxiliary": true,
+      "key": "same_m5_l4_y",
+      "note": "Same-direction 10-gon ladder y_4",
+      "ratio": null,
+      "raw": "4",
+      "tex": "4",
+      "word": "four"
+    },
+    "schroder_n10": {
+      "auxiliary": true,
+      "key": "schroder_n10",
+      "note": "Total labelled dissections of the 10-gon",
+      "ratio": null,
+      "raw": "20793",
+      "tex": "20{,}793",
+      "word": "twenty thousand seven hundred ninety-three"
+    },
+    "schroder_n4": {
+      "auxiliary": true,
+      "key": "schroder_n4",
+      "note": "Total labelled dissections of the 4-gon",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "schroder_n5": {
+      "auxiliary": true,
+      "key": "schroder_n5",
+      "note": "Total labelled dissections of the 5-gon",
+      "ratio": null,
+      "raw": "11",
+      "tex": "11",
+      "word": "eleven"
+    },
+    "schroder_n6": {
+      "auxiliary": true,
+      "key": "schroder_n6",
+      "note": "Total labelled dissections of the 6-gon",
+      "ratio": null,
+      "raw": "45",
+      "tex": "45",
+      "word": "forty-five"
+    },
+    "schroder_n7": {
+      "auxiliary": true,
+      "key": "schroder_n7",
+      "note": "Total labelled dissections of the 7-gon",
+      "ratio": null,
+      "raw": "197",
+      "tex": "197",
+      "word": "one hundred ninety-seven"
+    },
+    "schroder_n8": {
+      "auxiliary": true,
+      "key": "schroder_n8",
+      "note": "Total labelled dissections of the 8-gon",
+      "ratio": null,
+      "raw": "903",
+      "tex": "903",
+      "word": "nine hundred three"
+    },
+    "schroder_n9": {
+      "auxiliary": true,
+      "key": "schroder_n9",
+      "note": "Total labelled dissections of the 9-gon",
+      "ratio": null,
+      "raw": "4279",
+      "tex": "4279",
+      "word": "four thousand two hundred seventy-nine"
+    },
+    "shortcut_m5_dist": {
+      "auxiliary": false,
+      "key": "shortcut_m5_dist",
+      "note": "Shortest distance between opposite middles (2,7) in 10-gon ladder",
+      "ratio": null,
+      "raw": "3",
+      "tex": "3",
+      "word": "three"
+    },
+    "total_dissections_checked": {
+      "auxiliary": false,
+      "key": "total_dissections_checked",
+      "note": "Total dissections exhaustively checked for n=4..10",
+      "ratio": null,
+      "raw": "26231",
+      "tex": "26{,}231",
+      "word": "twenty-six thousand two hundred thirty-one"
+    },
+    "total_pairs_checked": {
+      "auxiliary": false,
+      "key": "total_pairs_checked",
+      "note": "Total vertex pairs checked across all dissections for n=4..10",
+      "ratio": null,
+      "raw": "1119953",
+      "tex": "1{,}119{,}953",
+      "word": null
+    }
+  }
+}
