@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "Counting Polygon Dissections with the Most Shortest Paths (Lean 4 Formalization)"
+title: "Counting polygon dissections with the most shortest paths"
 message: "If you use this Lean 4 formalization, please cite it using the metadata in this file."
 type: software
 authors:

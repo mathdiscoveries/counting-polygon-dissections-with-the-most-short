@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "Counting Polygon Dissections with the Most Shortest Paths"
+  name: "Counting polygon dissections with the most shortest paths"
   description: "A dissection D of a cyclically labelled convex n-gon is any set of pairwise non-crossing diagonals (the empty set and triangulations included), forming an outerplanar graph G(D) with boundary edges plus D. Using Fibonacci indexing F_1 = F_2 = 1, we prove unconditionally in pure-kernel Lean 4 that any pair of vertices at distance k in G(D) has at most F_{k+1} shortest paths, giving exact maximum M(2m) = M(2m+1) = F_{m+1} for all m >= 2 (the maximum also follows from Wang, Gyori, Tompkins, and Zhao, arXiv:2604.11525 Section 4). For the 2m-gon, every maximizing pair is antipodal at distance m, forcing a ladder dissection with alternating slanted diagonals and free rungs, giving exactly 2^m maximizing dissections per antipodal pair for m >= 3 (2 for m = 2). For m >= 4 every extremal dissection has a unique extremal pair, yielding exact count m * 2^m, with sharp small cases 3 (m = 2) and 21 (m = 3). Companion page: https://mathdiscoveries.org/results/counting-polygon-dissections-with-the-most-short"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["05C30", "05C38", "05C12"]
 
 sources:
-  - title: "Counting Polygon Dissections with the Most Shortest Paths"
+  - title: "Counting polygon dissections with the most shortest paths"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25502631"

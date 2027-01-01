@@ -1,4 +1,4 @@
-# Counting Polygon Dissections with the Most Shortest Paths
+# Counting polygon dissections with the most shortest paths
 
 Unconditional pure-kernel Lean 4 (`v4.35.0`, targeted Mathlib imports) formalization
 packaged for the Palomar Registry. It proves the exact maximum shortest-path count
